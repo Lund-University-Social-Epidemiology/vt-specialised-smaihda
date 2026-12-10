@@ -1,0 +1,1 @@
+smaihda.ado and smaihda.sthlp are the Stata command of smaihda v1.10.0 (https://github.com/Lund-University-Social-Epidemiology/smaihda, commit 1ec2dc474f74bae9e6f8060f2b075ee85328a6a8), licensed under CC BY 4.0 by its authors, Merlo et al. Cite the S-MAIHDA preprint (medRxiv, doi:10.64898/2026.08.17.26360592) and the Zenodo DOI of the version.

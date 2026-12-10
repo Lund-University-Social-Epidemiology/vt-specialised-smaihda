@@ -1,0 +1,836 @@
+key,value,lo,hi,unit,source
+periods.n,13,,,count,data report
+periods.first,2025-07,,,period,data report
+periods.last,2026-07,,,period,data report
+periods.analysis_n,13,,,count,"data report, periods of the analysis"
+periods.analysis_first,2025-07,,,period,"data report, periods of the analysis"
+periods.analysis_last,2026-07,,,period,"data report, periods of the analysis"
+build.period_count_test_pass,1,,,flag,"data report, period count test"
+build.extract_date,2026-09-17,,,date,spec source.extract_date
+build.source_title,"Väntetider till specialiserad vård, Status: Genomförd",,,text,data report
+build.margins,published,,,text,"data report, origin of the margins"
+build.cells_count,58130,,,count,"data report, cells by status"
+build.cells_masked,1405,,,count,"data report, cells by status"
+build.cells_unreported,525,,,count,"data report, cells by status"
+fv.build.K_n_gt_0,252,,,count,data report
+fv.build.N,2665119,,,count,data report
+fv.build.cases,439191,,,count,data report
+fv.build.published_national_total,2665119,,,count,data report
+fv.build.published_national_cases,439191,,,count,data report
+fv.build.area_periods,273,,,count,data report
+fv.build.area_periods_nonreported,3,,,count,data report
+fv.build.area_periods_masking,0,,,count,data report
+fv.build.stratum_periods_masked,0,,,count,data report
+fv.build.masked_n,0,,,count,data report
+fv.build.masked_cases,0,,,count,data report
+fv.build.n_periods_in_analysis,13,,,count,data report
+fv.build.additivity_checked,270,,,count,data report
+fv.build.additivity_pass,270,,,count,data report
+fv.build.anomaly_flags,1,,,count,data report
+fv.build.checksum_pass,1,,,flag,"data report, checksums of the spec"
+fv.build.anomaly_share_flags,24,,,count,"data report, the rule on the share of cases"
+fv.build.level_shifts,3,,,count,"data report, area-breaks with periods on both sides"
+fv.build.level_shift_flags,2,,,count,"data report, level shifts flagged"
+fv.build.area_periods_reported,270,,,count,data report
+fv.build.masked_share,0.0,,,percent,data report
+fv.build.nonreported_list,"Blekinge 2025-11, Blekinge 2025-12, Västerbotten 2026-07",,,periods,data report
+fv.build.empty_strata,0,,,count,data report
+fv.build.strata_below_minn,0,,,count,data report
+fv.build.smallest_n,1309,,,count,data report
+fv.build.smallest_area,Gotland,,,text,data report
+fv.build.smallest_sd,2,,,stratum,data report
+fv.build.table_rows,252,,,count,stratum table
+tr.build.K_n_gt_0,250,,,count,data report
+tr.build.N,924126,,,count,data report
+tr.build.cases,127091,,,count,data report
+tr.build.published_national_total,927185,,,count,data report
+tr.build.published_national_cases,127985,,,count,data report
+tr.build.area_periods,273,,,count,data report
+tr.build.area_periods_nonreported,2,,,count,data report
+tr.build.area_periods_masking,49,,,count,data report
+tr.build.stratum_periods_masked,229,,,count,data report
+tr.build.masked_n,3059,,,count,data report
+tr.build.masked_cases,894,,,count,data report
+tr.build.n_periods_in_analysis,13,,,count,data report
+tr.build.additivity_checked,222,,,count,data report
+tr.build.additivity_pass,222,,,count,data report
+tr.build.anomaly_flags,10,,,count,data report
+tr.build.checksum_pass,1,,,flag,"data report, checksums of the spec"
+tr.build.anomaly_share_flags,60,,,count,"data report, the rule on the share of cases"
+tr.build.level_shifts,3,,,count,"data report, area-breaks with periods on both sides"
+tr.build.level_shift_flags,1,,,count,"data report, level shifts flagged"
+tr.build.area_periods_reported,271,,,count,data report
+tr.build.masked_share,0.3299233702012004,,,percent,data report
+tr.build.nonreported_list,"Blekinge 2025-11, Västerbotten 2026-07",,,periods,data report
+tr.build.empty_strata,2,,,count,data report
+tr.build.strata_below_minn,0,,,count,data report
+tr.build.smallest_n,18,,,count,data report
+tr.build.smallest_area,Västerbotten,,,text,data report
+tr.build.smallest_sd,7,,,stratum,data report
+tr.build.table_rows,252,,,count,stratum table
+fv.VPC_A,7.337498430505465,7.275627039093406,7.3992265660581005,percent,engine v1.10.0: VPC_A
+fv.VPC_SD,0.4805608194362913,0.4628072198182783,0.4977569773592827,percent,engine v1.10.0: VPC_SD
+fv.VPC_ASD,7.818059249941757,7.754464731708355,7.884579733470732,percent,engine v1.10.0: VPC_ASD
+fv.GCCI,93.85319547891797,93.64503694297818,94.07406568819567,percent,engine v1.10.0: GCCI
+fv.VPC_A_s,4.791533329321404,4.718653193540839,4.867929695414937,percent,engine v1.10.0: VPC_A_s
+fv.VPC_A_c,4.789787098342886,4.716903976584976,4.8661849471212335,percent,engine v1.10.0: VPC_A_c
+fv.VPC_SD_s,0.4444117747945603,0.4213288190515802,0.46800865528466584,percent,engine v1.10.0: VPC_SD_s
+fv.VPC_SD_c,0.4242428069926758,0.40117574417170737,0.44785409107442165,percent,engine v1.10.0: VPC_SD_c
+fv.VPC_ASD_s,5.235945104115965,5.159928758317496,5.315673227237371,percent,engine v1.10.0: VPC_ASD_s
+fv.VPC_ASD_c,5.214029905335563,5.137986245805499,5.293761321853516,percent,engine v1.10.0: VPC_ASD_c
+fv.GCCI_s,91.51229117270138,91.07986029720473,91.94789661764605,percent,engine v1.10.0: GCCI_s
+fv.GCCI_c,91.86343740455833,91.42885163327946,92.29758512199756,percent,engine v1.10.0: GCCI_c
+fv.AUC,71.14527623587567,71.06830043010063,71.22621496219884,percent,engine v1.10.0: AUC
+fv.AUC_area,70.17560914264635,70.09811889708845,70.25273822652287,percent,engine v1.10.0: AUC_area
+fv.AUC_s,65.56083061521724,65.4504554047907,65.6768489225593,percent,engine v1.10.0: AUC_s
+fv.AUC_area_s,65.01148087645146,64.90171675204273,65.12621685090797,percent,engine v1.10.0: AUC_area_s
+fv.CCI,91.86343740455831,91.42885163327944,92.29758512199756,percent,engine v1.10.0: CCI
+fv.G,1.4425390156008433,1.2475785123365626,1.64100480541908,percent,engine v1.10.0: G
+fv.CMI,6.694023579840831,6.295160638031674,7.1012635017951995,percent,engine v1.10.0: CMI
+fv.N,2665119,,,count,engine
+fv.cases,439191,,,count,engine
+fv.K_all,252,,,count,engine
+fv.K_std,252,,,count,engine
+fv.N_excl,0.0,,,count,engine
+fv.median_n,4892.0,,,count,engine
+fv.min_n,1309.0,,,count,engine
+fv.n_lt10,0,,,count,engine
+fv.n_lt30,0,,,count,engine
+fv.cells_p0,0,,,count,engine
+fv.step4_sig,159,,,count,engine
+fv.grid,252,,,count,engine
+fv.prevalence,16.479226631156056,,,percent,engine
+fv.pstar,23.16126936301836,,,percent,"engine (pbar_s, plain mean of the stratum proportions)"
+fv.sens,76.1468245023236,,,percent,engine classify()
+fv.spec,55.21908165942474,,,percent,engine classify()
+fv.ppv,25.12204960709003,,,percent,engine classify()
+fv.TP,334430.0,,,count,engine classify()
+fv.FP,996791.0,,,count,engine classify()
+fv.FN,104761.0,,,count,engine classify()
+fv.TN,1229137.0,,,count,engine classify()
+fv.n_flag,176,,,count,engine classify()
+fv.comp.V_A,0.010099022850650926,,,variance,engine decompose()
+fv.comp.V_SD,0.0006614236095012442,,,variance,engine decompose()
+fv.comp.V_I,0.12687532881530808,,,variance,engine decompose()
+fv.comp.V_A_s,0.008527408195458644,,,variance,engine decompose()
+fv.comp.V_SD_s,0.0007909118751926044,,,variance,engine decompose()
+fv.comp.V_I_s,0.16864993370890308,,,variance,engine decompose()
+fv.comp.V_A_c,0.008524300458679218,,,variance,engine decompose()
+fv.comp.V_SD_c,0.00075501751539023,,,variance,engine decompose()
+fv.coAUC_EAR,64.80367048169472,64.68950192281268,64.92211525530746,percent,engine v1.10.0: coAUC*EAR (auc_area_ear)
+fv.coAUC_EAR_SI2b,64.80367048169472,64.68950192281268,64.92211525530746,percent,"SI-2b check (own function, same replicates)"
+fv.band.AUC_s,small,,,text,ESS Table 5 band of AUC_s
+fv.band.AUC_area_s,small,,,text,ESS Table 5 band of AUC_area_s
+fv.band.coAUC_EAR,small,,,text,ESS Table 5 band of coAUC_EAR
+fv.band.AUC,moderate,,,text,ESS Table 5 band of AUC
+fv.band.AUC_area,moderate,,,text,ESS Table 5 band of AUC_area
+fv.AUC_added_by_SD,0.9696670932293188,,,points,coAUC A-SD minus coAUC area
+fv.AUC_s_minus_AUC,-5.584445620658428,,,points,"coAUC* minus coAUC, A-SD"
+fv.AUC_area_s_minus_EAR,0.20781039475673424,,,points,"coAUC* minus coAUC*EAR, area"
+fv.decomp_sum,99.99999999999999,,,percent,engine three_way()
+fv.VPC_ASD_share_area,91.86343740455831,,,percent,VPC* area corrected as a share of VPC* A-SD corrected
+tr.VPC_A,12.906075961501816,12.776334735580125,13.033210512718489,percent,engine v1.10.0: VPC_A
+tr.VPC_SD,1.2641215535571195,1.2071172984264558,1.3223565719450179,percent,engine v1.10.0: VPC_SD
+tr.VPC_ASD,14.170197515058938,14.027850776715162,14.307591738924968,percent,engine v1.10.0: VPC_ASD
+tr.GCCI,91.07901246814862,90.69939188930279,91.46059947796232,percent,engine v1.10.0: GCCI
+tr.VPC_A_s,5.694892191573612,5.393693085575831,6.021911501987255,percent,engine v1.10.0: VPC_A_s
+tr.VPC_A_c,5.675879440907938,5.375209947394782,6.003141459989559,percent,engine v1.10.0: VPC_A_c
+tr.VPC_SD_s,2.15679600581362,1.907098358565425,2.460225693995916,percent,engine v1.10.0: VPC_SD_s
+tr.VPC_SD_c,1.9466084950768483,1.6894367684467935,2.260137822225233,percent,engine v1.10.0: VPC_SD_c
+tr.VPC_ASD_s,7.851688197387233,7.5753665261101055,8.137238447926453,percent,engine v1.10.0: VPC_ASD_s
+tr.VPC_ASD_c,7.622487935984787,7.343319481033905,7.912703783024668,percent,engine v1.10.0: VPC_ASD_c
+tr.GCCI_s,72.53079908940695,69.16420127066193,75.55146732679304,percent,engine v1.10.0: GCCI_s
+tr.GCCI_c,74.4622948383144,70.86421577781302,77.64208848844228,percent,engine v1.10.0: GCCI_c
+tr.AUC,79.28769820204383,79.17332796746804,79.39911899272136,percent,engine v1.10.0: AUC
+tr.AUC_area,77.86959531752495,77.75844907423989,77.98214512935098,percent,engine v1.10.0: AUC_area
+tr.AUC_s,67.95923063919892,67.64172343397783,68.28247622898202,percent,engine v1.10.0: AUC_s
+tr.AUC_area_s,67.53455822195622,67.30877420821967,67.76491423151965,percent,engine v1.10.0: AUC_area_s
+tr.CCI,74.46229483831442,70.8642157778131,77.64208848844227,percent,engine v1.10.0: CCI
+tr.G,0.8185317150286331,0.41387184796391197,1.3084559819033472,percent,engine v1.10.0: G
+tr.CMI,24.719173446656946,21.59511163981353,28.29850799990348,percent,engine v1.10.0: CMI
+tr.N,924126,,,count,engine
+tr.cases,127091,,,count,engine
+tr.K_all,250,,,count,engine
+tr.K_std,250,,,count,engine
+tr.N_excl,0.0,,,count,engine
+tr.median_n,1159.0,,,count,engine
+tr.min_n,18.0,,,count,engine
+tr.n_lt10,0,,,count,engine
+tr.n_lt30,3,,,count,engine
+tr.cells_p0,0,,,count,engine
+tr.step4_sig,163,,,count,engine
+tr.grid,252,,,count,engine
+tr.prevalence,13.752561880089944,,,percent,engine
+tr.pstar,25.80062181945868,,,percent,"engine (pbar_s, plain mean of the stratum proportions)"
+tr.sens,88.11481536851548,,,percent,engine classify()
+tr.spec,59.96788095880356,,,percent,engine classify()
+tr.ppv,25.97945510560113,,,percent,engine classify()
+tr.TP,111986.0,,,count,engine classify()
+tr.FP,319070.0,,,count,engine classify()
+tr.FN,15105.0,,,count,engine classify()
+tr.TN,477965.0,,,count,engine classify()
+tr.n_flag,217,,,count,engine classify()
+tr.comp.V_A,0.01530819650276879,,,variance,engine decompose()
+tr.comp.V_SD,0.0014994039398932779,,,variance,engine decompose()
+tr.comp.V_I,0.10180472253166706,,,variance,engine decompose()
+tr.comp.V_A_s,0.010902245207486219,,,variance,engine decompose()
+tr.comp.V_SD_s,0.0041289489119212975,,,variance,engine decompose()
+tr.comp.V_I_s,0.17640781544810652,,,variance,engine decompose()
+tr.comp.V_A_c,0.010865847385920311,,,variance,engine decompose()
+tr.comp.V_SD_c,0.003726568023132209,,,variance,engine decompose()
+tr.coAUC_EAR,65.1539275636774,64.75961718933846,65.55070944784498,percent,engine v1.10.0: coAUC*EAR (auc_area_ear)
+tr.coAUC_EAR_SI2b,65.1539275636774,64.75961718933846,65.55070944784498,percent,"SI-2b check (own function, same replicates)"
+tr.band.AUC_s,moderate,,,text,ESS Table 5 band of AUC_s
+tr.band.AUC_area_s,moderate,,,text,ESS Table 5 band of AUC_area_s
+tr.band.coAUC_EAR,small,,,text,ESS Table 5 band of coAUC_EAR
+tr.band.AUC,very large,,,text,ESS Table 5 band of AUC
+tr.band.AUC_area,very large,,,text,ESS Table 5 band of AUC_area
+tr.AUC_added_by_SD,1.4181028845188735,,,points,coAUC A-SD minus coAUC area
+tr.AUC_s_minus_AUC,-11.328467562844907,,,points,"coAUC* minus coAUC, A-SD"
+tr.AUC_area_s_minus_EAR,2.380630658278818,,,points,"coAUC* minus coAUC*EAR, area"
+tr.decomp_sum,100.0,,,percent,engine three_way()
+tr.VPC_ASD_share_area,74.4622948383144,,,percent,VPC* area corrected as a share of VPC* A-SD corrected
+fv.d.N,2665119.0,,,count,SI-2c
+fv.d.cases,439191.0,,,count,SI-2c
+fv.d.prevalence,16.479226631156056,,,percent,SI-2c
+fv.d.K,252,,,count,SI-2c
+fv.d.n_areas,21,,,count,SI-2c
+fv.d.n_sd,12,,,count,SI-2c
+fv.d.pstar,23.16126936301836,,,percent,SI-2c
+fv.d.pstar_mean_of_ears,23.16126936301836,,,percent,SI-2c
+fv.d.median_n,4892.0,,,count,SI-2c
+fv.d.min_n,1309.0,,,count,SI-2c
+fv.d.max_n,116387.0,,,count,SI-2c
+fv.d.n_small,0,,,count,SI-2c
+fv.d.n_lt10,0,,,count,SI-2c
+fv.d.cells_p0,0,,,count,SI-2c
+fv.d.K_large,252,,,count,SI-2c
+fv.d.K_std,252,,,count,SI-2c
+fv.d.n_below_minn,0,,,count,SI-2c
+fv.d.N_below_minn,0.0,,,count,SI-2c
+fv.d.crude_min,5.276152512192719,,,percent,SI-2c
+fv.d.crude_min_area,Stockholm,,,text,SI-2c
+fv.d.crude_max,41.92011838880239,,,percent,SI-2c
+fv.d.crude_max_area,Västerbotten,,,text,SI-2c
+fv.d.sd_pooled_min,13.422215187141152,,,percent,SI-2c
+fv.d.sd_pooled_min_sd,8,,,stratum,SI-2c
+fv.d.sd_pooled_max,18.145871215401044,,,percent,SI-2c
+fv.d.sd_pooled_max_sd,11,,,stratum,SI-2c
+fv.d.cell_large_min,3.950613040975367,,,percent,SI-2c
+fv.d.cell_large_min_area,Stockholm,,,text,SI-2c
+fv.d.cell_large_min_sd,9,,,stratum,SI-2c
+fv.d.cell_large_max,46.238815862145145,,,percent,SI-2c
+fv.d.cell_large_max_area,Västerbotten,,,text,SI-2c
+fv.d.cell_large_max_sd,11,,,stratum,SI-2c
+fv.d.cell_min,3.950613040975367,,,percent,SI-2c
+fv.d.cell_min_lo,3.840210742548331,,,percent,SI-2c
+fv.d.cell_min_hi,4.064055154606245,,,percent,SI-2c
+fv.d.cell_min_n,116387.0,,,count,SI-2c
+fv.d.cell_min_cases,4598.0,,,count,SI-2c
+fv.d.cell_min_area,Stockholm,,,text,SI-2c
+fv.d.cell_min_sd,9,,,stratum,SI-2c
+fv.d.n_raised,14,,,count,SI-2c
+fv.d.n_lowered,7,,,count,SI-2c
+fv.d.raised_max,1.9285612281583098,,,points,SI-2c
+fv.d.raised_max_area,Uppsala,,,text,SI-2c
+fv.d.lowered_max,-0.5168916525195966,,,points,SI-2c
+fv.d.lowered_max_area,Västernorrland,,,text,SI-2c
+fv.d.mean_gap,0.17756894474328433,,,points,SI-2c
+fv.d.ear_min,5.4158407117564735,,,percent,SI-2c
+fv.d.ear_min_area,Stockholm,,,text,SI-2c
+fv.d.ear_max,41.777783270125184,,,percent,SI-2c
+fv.d.ear_max_area,Västerbotten,,,text,SI-2c
+fv.d.ard_min,-17.74542865126189,,,points,SI-2c
+fv.d.ard_max,18.616513907106825,,,points,SI-2c
+fv.d.delta_min,-2.347045625971232,,,points,SI-2c
+fv.d.delta_min_sd,8,,,stratum,SI-2c
+fv.d.delta_max,1.8300048839232135,,,points,SI-2c
+fv.d.delta_max_sd,3,,,stratum,SI-2c
+fv.d.Delta_topsd_min,-1.5469245119312829,,,points,SI-2c
+fv.d.Delta_topsd_min_area,Halland,,,text,SI-2c
+fv.d.Delta_topsd_max,7.727359899284964,,,points,SI-2c
+fv.d.Delta_topsd_max_area,Blekinge,,,text,SI-2c
+fv.d.gamma_sig,173,,,count,SI-2c
+fv.d.gamma_sig_chance,12.600000000000001,,,count,SI-2c
+fv.d.gamma_min,-7.6696337736668845,,,points,SI-2c
+fv.d.gamma_max,5.9992945356336715,,,points,SI-2c
+fv.d.floor_cells,0,,,count,SI-2c
+fv.d.floor_share_Vcmi,0.0,,,percent,SI-2c
+fv.d.n_areas_ear_below_mindelta,0,,,count,SI-2c
+fv.d.gamma_rowmean_absmax,6.534125092845973e-15,,,points,SI-2c
+fv.d.gamma_rowmean_absmax_area,Örebro,,,text,SI-2c
+fv.d.gamma_colmean_absmax,2.3129646346357425e-16,,,points,SI-2c
+fv.d.gamma_msq_top_sd,8,,,stratum,SI-2c
+fv.d.gamma_msq_top,0.13641915737197585,,,x100,SI-2c
+fv.d.gamma_ear_corr_top_sd,0.0249621876593607,,,correlation,SI-2c
+fv.d.gamma_ear_corr_all,1.2346437595525044e-16,,,correlation,SI-2c
+fv.d.gamma_msq_twin_sd,2,,,stratum,SI-2c
+fv.d.dev_std_wilson,166,,,count,SI-2c
+fv.d.dev_std_wald,167,,,count,SI-2c
+fv.d.dev_crude_wilson,159,,,count,SI-2c
+fv.d.dev_crude_wald,159,,,count,SI-2c
+fv.d.dev_std_wilson_large,166,,,count,SI-2c
+fv.d.dev_crude_wilson_large,159,,,count,SI-2c
+fv.d.crude_chain_area,93.39339623837121,,,percent,SI-2c
+fv.d.crude_chain_common,1.488681536459902,,,percent,SI-2c
+fv.d.crude_chain_mod,7.269582088830419,,,percent,SI-2c
+fv.d.crude_chain_sum,102.15165986366152,,,percent,SI-2c
+fv.d.std_unc_cci,91.51229117270138,,,percent,SI-2c
+fv.d.std_unc_g,1.454844181767019,,,percent,SI-2c
+fv.d.std_unc_cmi,7.032864645531606,,,percent,SI-2c
+fv.d.std_unc_sum,100.0,,,percent,SI-2c
+fv.d.corr_gammaprime_gamma,0.9835838903607634,,,correlation,SI-2c
+fv.d.mean_deltaprime,0.17756894474328447,,,points,SI-2c
+fv.d.tjur_crude_cases,23.00893017914185,,,percent,SI-2c
+fv.d.tjur_crude_noncases,15.190870929200099,,,percent,SI-2c
+fv.d.tjur_crude_diff,7.81805924994175,,,percent,SI-2c
+fv.d.tjur_std_cases,27.18450311787025,,,percent,SI-2c
+fv.d.tjur_std_noncases,21.948558013754294,,,percent,SI-2c
+fv.d.tjur_std_diff,5.235945104115958,,,percent,SI-2c
+fv.d.VPC_ASD_noise,0.02191519878040199,,,percent,SI-2c
+fv.d.VPC_A_crude,7.337498430505465,,,percent,SI-2c
+fv.d.VPC_ASD_crude,7.818059249941757,,,percent,SI-2c
+fv.d.VPC_A_std_unc,4.791533329321404,,,percent,SI-2c
+fv.d.VPC_ASD_std_unc,5.235945104115965,,,percent,SI-2c
+fv.d.VPC_A_std_c,4.789787098342886,,,percent,SI-2c
+fv.d.VPC_ASD_std_c,5.214029905335563,,,percent,SI-2c
+fv.d.VPC_SD_std_c,0.4242428069926758,,,percent,SI-2c
+fv.d.flag_n,176,,,count,SI-2c
+fv.d.flag_share_individuals,49.94977710188551,,,percent,SI-2c
+fv.d.sens,76.1468245023236,,,percent,SI-2c
+fv.d.spec,55.21908165942474,,,percent,SI-2c
+fv.d.ppv,25.12204960709003,,,percent,SI-2c
+fv.d.FN,104761.0,,,count,SI-2c
+fv.d.FP,996791.0,,,count,SI-2c
+fv.d.TP,334430.0,,,count,SI-2c
+fv.d.TN,1229137.0,,,count,SI-2c
+fv.d.FN_share,23.85317549767641,,,percent,SI-2c
+fv.d.FP_share,44.780918340575255,,,percent,SI-2c
+fv.d.noncases,2225928.0,,,count,SI-2c
+tr.d.N,924126.0,,,count,SI-2c
+tr.d.cases,127091.0,,,count,SI-2c
+tr.d.prevalence,13.752561880089944,,,percent,SI-2c
+tr.d.K,250,,,count,SI-2c
+tr.d.n_areas,21,,,count,SI-2c
+tr.d.n_sd,12,,,count,SI-2c
+tr.d.pstar,25.80062181945868,,,percent,SI-2c
+tr.d.pstar_mean_of_ears,25.83524234982707,,,percent,SI-2c
+tr.d.median_n,1159.0,,,count,SI-2c
+tr.d.min_n,18.0,,,count,SI-2c
+tr.d.max_n,64929.0,,,count,SI-2c
+tr.d.n_small,3,,,count,SI-2c
+tr.d.n_lt10,0,,,count,SI-2c
+tr.d.cells_p0,0,,,count,SI-2c
+tr.d.K_large,247,,,count,SI-2c
+tr.d.K_std,250,,,count,SI-2c
+tr.d.n_below_minn,0,,,count,SI-2c
+tr.d.N_below_minn,0.0,,,count,SI-2c
+tr.d.crude_min,2.1255353560265795,,,percent,SI-2c
+tr.d.crude_min_area,Stockholm,,,text,SI-2c
+tr.d.crude_max,50.72336142911058,,,percent,SI-2c
+tr.d.crude_max_area,Västerbotten,,,text,SI-2c
+tr.d.sd_pooled_min,12.195037266793204,,,percent,SI-2c
+tr.d.sd_pooled_min_sd,6,,,stratum,SI-2c
+tr.d.sd_pooled_max,17.123308685914154,,,percent,SI-2c
+tr.d.sd_pooled_max_sd,1,,,stratum,SI-2c
+tr.d.cell_large_min,1.4946764946764948,,,percent,SI-2c
+tr.d.cell_large_min_area,Stockholm,,,text,SI-2c
+tr.d.cell_large_min_sd,7,,,stratum,SI-2c
+tr.d.cell_large_max,54.083885209713024,,,percent,SI-2c
+tr.d.cell_large_max_area,Örebro,,,text,SI-2c
+tr.d.cell_large_max_sd,2,,,stratum,SI-2c
+tr.d.cell_min,1.4946764946764948,,,percent,SI-2c
+tr.d.cell_min_lo,1.272404322294324,,,percent,SI-2c
+tr.d.cell_min_hi,1.7550864221319886,,,percent,SI-2c
+tr.d.cell_min_n,9768.0,,,count,SI-2c
+tr.d.cell_min_cases,146.0,,,count,SI-2c
+tr.d.cell_min_area,Stockholm,,,text,SI-2c
+tr.d.cell_min_sd,7,,,stratum,SI-2c
+tr.d.n_raised,12,,,count,SI-2c
+tr.d.n_lowered,9,,,count,SI-2c
+tr.d.raised_max,5.599271853021117,,,points,SI-2c
+tr.d.raised_max_area,Västmanland,,,text,SI-2c
+tr.d.lowered_max,-6.096827441992353,,,points,SI-2c
+tr.d.lowered_max_area,Jämtland Härjedalen,,,text,SI-2c
+tr.d.mean_gap,0.022097508823757623,,,points,SI-2c
+tr.d.ear_min,2.05356531341969,,,percent,SI-2c
+tr.d.ear_min_area,Stockholm,,,text,SI-2c
+tr.d.ear_max,45.85933024250064,,,percent,SI-2c
+tr.d.ear_max_area,Västerbotten,,,text,SI-2c
+tr.d.ard_min,-23.74705650603899,,,points,SI-2c
+tr.d.ard_max,20.05870842304196,,,points,SI-2c
+tr.d.delta_min,-2.4613722037281387,,,points,SI-2c
+tr.d.delta_min_sd,8,,,stratum,SI-2c
+tr.d.delta_max,1.6051217357914562,,,points,SI-2c
+tr.d.delta_max_sd,3,,,stratum,SI-2c
+tr.d.Delta_topsd_min,-9.221640531642933,,,points,SI-2c
+tr.d.Delta_topsd_min_area,Jämtland Härjedalen,,,text,SI-2c
+tr.d.Delta_topsd_max,10.248040700571485,,,points,SI-2c
+tr.d.Delta_topsd_max_area,Västmanland,,,text,SI-2c
+tr.d.gamma_sig,163,,,count,SI-2c
+tr.d.gamma_sig_chance,12.5,,,count,SI-2c
+tr.d.gamma_min,-25.40835854342058,,,points,SI-2c
+tr.d.gamma_max,18.731941207706356,,,points,SI-2c
+tr.d.floor_cells,1,,,count,SI-2c
+tr.d.floor_share_Vcmi,0.08370517441093694,,,percent,SI-2c
+tr.d.n_areas_ear_below_mindelta,1,,,count,SI-2c
+tr.d.gamma_rowmean_absmax,0.12580441496057548,,,points,SI-2c
+tr.d.gamma_rowmean_absmax_area,Gävleborg,,,text,SI-2c
+tr.d.gamma_colmean_absmax,8.326672684688674e-16,,,points,SI-2c
+tr.d.gamma_msq_top_sd,1,,,stratum,SI-2c
+tr.d.gamma_msq_top,0.9416716860706107,,,x100,SI-2c
+tr.d.gamma_ear_corr_top_sd,-0.44954565210179304,,,correlation,SI-2c
+tr.d.gamma_ear_corr_all,0.00034661766806948587,,,correlation,SI-2c
+tr.d.gamma_msq_twin_sd,7,,,stratum,SI-2c
+tr.d.dev_std_wilson,160,,,count,SI-2c
+tr.d.dev_std_wald,160,,,count,SI-2c
+tr.d.dev_crude_wilson,163,,,count,SI-2c
+tr.d.dev_crude_wald,163,,,count,SI-2c
+tr.d.dev_std_wilson_large,159,,,count,SI-2c
+tr.d.dev_crude_wilson_large,162,,,count,SI-2c
+tr.d.crude_chain_area,95.329667581697,,,percent,SI-2c
+tr.d.crude_chain_common,0.9170519659708667,,,percent,SI-2c
+tr.d.crude_chain_mod,31.647059587732944,,,percent,SI-2c
+tr.d.crude_chain_sum,127.8937791354008,,,percent,SI-2c
+tr.d.std_unc_cci,72.53079908940697,,,percent,SI-2c
+tr.d.std_unc_g,0.9129365253825695,,,percent,SI-2c
+tr.d.std_unc_cmi,26.556264385210465,,,percent,SI-2c
+tr.d.std_unc_sum,100.0,,,percent,SI-2c
+tr.d.corr_gammaprime_gamma,0.9159829059605548,,,correlation,SI-2c
+tr.d.mean_deltaprime,0.031606924897497016,,,points,SI-2c
+tr.d.tjur_crude_cases,25.97399421335943,,,percent,SI-2c
+tr.d.tjur_crude_noncases,11.803796698300498,,,percent,SI-2c
+tr.d.tjur_crude_diff,14.170197515058932,,,percent,SI-2c
+tr.d.tjur_std_cases,31.626525638594956,,,percent,SI-2c
+tr.d.tjur_std_noncases,23.774837441207726,,,percent,SI-2c
+tr.d.tjur_std_diff,7.8516881973872295,,,percent,SI-2c
+tr.d.VPC_ASD_noise,0.22920026140244576,,,percent,SI-2c
+tr.d.VPC_A_crude,12.906075961501816,,,percent,SI-2c
+tr.d.VPC_ASD_crude,14.170197515058938,,,percent,SI-2c
+tr.d.VPC_A_std_unc,5.694892191573612,,,percent,SI-2c
+tr.d.VPC_ASD_std_unc,7.851688197387233,,,percent,SI-2c
+tr.d.VPC_A_std_c,5.675879440907938,,,percent,SI-2c
+tr.d.VPC_ASD_std_c,7.622487935984787,,,percent,SI-2c
+tr.d.VPC_SD_std_c,1.9466084950768483,,,percent,SI-2c
+tr.d.flag_n,217,,,count,SI-2c
+tr.d.flag_share_individuals,46.64472160722672,,,percent,SI-2c
+tr.d.sens,88.11481536851548,,,percent,SI-2c
+tr.d.spec,59.96788095880356,,,percent,SI-2c
+tr.d.ppv,25.97945510560113,,,percent,SI-2c
+tr.d.FN,15105.0,,,count,SI-2c
+tr.d.FP,319070.0,,,count,SI-2c
+tr.d.TP,111986.0,,,count,SI-2c
+tr.d.TN,477965.0,,,count,SI-2c
+tr.d.FN_share,11.885184631484528,,,percent,SI-2c
+tr.d.FP_share,40.03211904119644,,,percent,SI-2c
+tr.d.noncases,797035.0,,,count,SI-2c
+fv.d.crude_ratio,7.945205960579936,,,ratio,crude maximum over crude minimum
+fv.d.flag_share_cases,76.1468245023236,,,percent,TP over all cases (= sensitivity)
+tr.d.crude_ratio,23.86380508105568,,,ratio,crude maximum over crude minimum
+tr.d.flag_share_cases,88.11481536851548,,,percent,TP over all cases (= sensitivity)
+sd.labels,"{""1"": ""Men, 0–17"", ""2"": ""Men, 18–34"", ""3"": ""Men, 35–49"", ""4"": ""Men, 50–64"", ""5"": ""Men, 65–79"", ""6"": ""Men, 80+"", ""7"": ""Women, 0–17"", ""8"": ""Women, 18–34"", ""9"": ""Women, 35–49"", ""10"": ""Women, 50–64"", ""11"": ""Women, 65–79"", ""12"": ""Women, 80+""}",,,json,"spec, display labels"
+sd.words,"{""1"": ""men aged 0–17"", ""2"": ""men aged 18–34"", ""3"": ""men aged 35–49"", ""4"": ""men aged 50–64"", ""5"": ""men aged 65–79"", ""6"": ""men aged 80 and over"", ""7"": ""women aged 0–17"", ""8"": ""women aged 18–34"", ""9"": ""women aged 35–49"", ""10"": ""women aged 50–64"", ""11"": ""women aged 65–79"", ""12"": ""women aged 80 and over""}",,,json,"spec, category texts"
+fv.t1.pct.sex.1,42.50571925681367,,,percent,stratum table
+fv.t1.pct.sex.2,57.49428074318633,,,percent,stratum table
+fv.t1.pct.age6.1,16.72949688175275,,,percent,stratum table
+fv.t1.pct.age6.2,15.432819322514304,,,percent,stratum table
+fv.t1.pct.age6.3,15.755018819047104,,,percent,stratum table
+fv.t1.pct.age6.4,18.465254271948083,,,percent,stratum table
+fv.t1.pct.age6.5,22.12190149858224,,,percent,stratum table
+fv.t1.pct.age6.6,11.495509206155523,,,percent,stratum table
+fv.n_group_areas,4,,,count,stratum table (norra column)
+tr.t1.pct.sex.1,46.327448854377,,,percent,stratum table
+tr.t1.pct.sex.2,53.672551145623,,,percent,stratum table
+tr.t1.pct.age6.1,5.890863367116605,,,percent,stratum table
+tr.t1.pct.age6.2,10.63707762794251,,,percent,stratum table
+tr.t1.pct.age6.3,13.32415709546101,,,percent,stratum table
+tr.t1.pct.age6.4,19.78280018092771,,,percent,stratum table
+tr.t1.pct.age6.5,30.793636365603824,,,percent,stratum table
+tr.t1.pct.age6.6,19.57146536294834,,,percent,stratum table
+tr.n_group_areas,4,,,count,stratum table (norra column)
+fv.tA.total,2665119,,,count,stratum-period file
+fv.series.n_periods,13,,,count,"data report, national series"
+fv.series.min,10.849338454972257,,,percent,data report
+fv.series.max,23.533755319285156,,,percent,data report
+tr.tA.total,924126,,,count,stratum-period file
+tr.series.n_periods,13,,,count,"data report, national series"
+tr.series.min,6.64784678401417,,,percent,data report
+tr.series.max,20.369609374082728,,,percent,data report
+examples.areas,"AB,M,AC",,,text,spec figures.examples
+fv.sens.PC.est.prevalence,18.30755374956969,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.est.VPC_ASD_crude,7.187123814769092,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.VPC_ASD_crude,-0.6299999999999999,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.CCI_crude,93.27120580759546,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.CCI_crude,-0.5799999999999983,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.VPC_ASD_std_uncorr,4.403016456833843,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.VPC_ASD_std_uncorr,-0.8399999999999999,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.VPC_ASD_std_corr,4.381606027513187,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.VPC_ASD_std_corr,-0.8300000000000001,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.VPC_A_std_corr,3.931796211192138,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.VPC_A_std_corr,-0.8599999999999999,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.CCI_std_corr,89.73413370584709,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.CCI_std_corr,-2.1299999999999955,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.AUC,69.46923931201809,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.AUC,-1.6800000000000068,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.AUC_area,68.27540247708713,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.AUC_area,-1.9000000000000057,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.AUC_s,63.69881523520531,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.AUC_s,-1.8599999999999994,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.AUC_area_ear,62.813166749598004,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.AUC_area_ear,-1.9899999999999949,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.decomp_CCI,89.73413370584709,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.decomp_CCI,-2.200000000000003,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.decomp_G,1.6887219241660103,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.decomp_G,0.30000000000000004,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.est.decomp_CMI,8.577144369986904,,,percent,SI-3: patient-chosen long waits added back
+fv.sens.PC.change.decomp_CMI,1.8999999999999995,,,points,SI-3: patient-chosen long waits added back minus main analysis
+fv.sens.PC.N,2724766.0,,,count,SI-3
+fv.sens.PC.K,252.0,,,count,SI-3
+fv.sens.PC.max_change,2.200000000000003,,,points,SI-3
+fv.sens.PC.max_change_measure,decomp_CCI,,,text,SI-3
+fv.sens.max_change,2.200000000000003,,,points,SI-3: largest absolute change of any summary measure
+fv.sens.max_change_version,patient-chosen long waits added back,,,text,SI-3
+fv.sens.max_change_measure,decomp_CCI,,,text,SI-3
+tr.sens.H2.est.prevalence,13.803732592451984,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.est.VPC_ASD_crude,14.187855679843533,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.VPC_ASD_crude,0.019999999999999574,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.CCI_crude,91.10434855521507,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.CCI_crude,0.01999999999999602,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.VPC_ASD_std_uncorr,8.038001876721163,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.VPC_ASD_std_uncorr,0.1899999999999995,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.VPC_ASD_std_corr,7.855282461764632,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.VPC_ASD_std_corr,0.2400000000000002,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.VPC_A_std_corr,6.11425291143533,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.VPC_A_std_corr,0.4300000000000006,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.CCI_std_corr,77.83619419411443,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.CCI_std_corr,3.3800000000000097,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.AUC,79.2753268467783,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.AUC,-0.010000000000005116,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.AUC_area,77.85870016619762,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.AUC_area,-0.010000000000005116,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.AUC_s,68.13097846812967,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.AUC_s,0.1700000000000017,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.AUC_area_ear,65.63676576388814,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.AUC_area_ear,0.4899999999999949,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.decomp_CCI,77.8361941941144,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.decomp_CCI,3.299999999999997,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.decomp_G,1.3543132045607278,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.decomp_G,0.5999999999999999,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.est.decomp_CMI,20.80949260132488,,,percent,SI-3: H2 margin allocation
+tr.sens.H2.change.decomp_CMI,-3.8999999999999986,,,points,SI-3: H2 margin allocation minus main analysis
+tr.sens.H2.N,927184.0,,,count,SI-3
+tr.sens.H2.K,252.0,,,count,SI-3
+tr.sens.H2.max_change,3.8999999999999986,,,points,SI-3
+tr.sens.H2.max_change_measure,decomp_CMI,,,text,SI-3
+tr.sens.H3.est.prevalence,13.803732592451984,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.est.VPC_ASD_crude,14.216346127690846,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.VPC_ASD_crude,0.05000000000000071,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.CCI_crude,90.92176973588538,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.CCI_crude,-0.1599999999999966,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.VPC_ASD_std_uncorr,10.655946984501135,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.VPC_ASD_std_uncorr,2.8100000000000005,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.VPC_ASD_std_corr,10.504850929176484,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.VPC_ASD_std_corr,2.88,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.VPC_A_std_corr,6.993473867407116,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.VPC_A_std_corr,1.3100000000000005,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.CCI_std_corr,66.57375639651615,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.CCI_std_corr,-7.890000000000001,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.AUC,79.26535525044909,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.AUC,-0.020000000000010232,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.AUC_area,77.85870016619762,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.AUC_area,-0.010000000000005116,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.AUC_s,69.59718930192022,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.AUC_s,1.6400000000000006,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.AUC_area_ear,66.58621388930189,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.AUC_area_ear,1.4399999999999977,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.decomp_CCI,66.5737563965162,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.decomp_CCI,-7.900000000000006,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.decomp_G,2.7368819382504177,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.decomp_G,1.9000000000000001,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.est.decomp_CMI,30.689361665233395,,,percent,"SI-3: H3 margins, low-risk strata first"
+tr.sens.H3.change.decomp_CMI,6.0,,,points,"SI-3: H3 margins, low-risk strata first minus main analysis"
+tr.sens.H3.N,927184.0,,,count,SI-3
+tr.sens.H3.K,252.0,,,count,SI-3
+tr.sens.H3.max_change,7.900000000000006,,,points,SI-3
+tr.sens.H3.max_change_measure,decomp_CCI,,,text,SI-3
+tr.sens.H4.est.prevalence,13.803409032079934,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.est.VPC_ASD_crude,14.309963365790972,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.VPC_ASD_crude,0.14000000000000057,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.CCI_crude,90.32279712927377,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.CCI_crude,-0.7600000000000051,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.VPC_ASD_std_uncorr,9.49125956501807,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.VPC_ASD_std_uncorr,1.6400000000000006,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.VPC_ASD_std_corr,9.348271350773292,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.VPC_ASD_std_corr,1.7299999999999995,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.VPC_A_std_corr,5.458374410828496,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.VPC_A_std_corr,-0.21999999999999975,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.CCI_std_corr,58.389131059797236,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.CCI_std_corr,-16.069999999999993,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.AUC,79.34380367277623,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.AUC,0.04999999999999716,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.AUC_area,77.85814340131871,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.AUC_area,-0.010000000000005116,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.AUC_s,69.57080217806006,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.AUC_s,1.6099999999999994,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.AUC_area_ear,64.90776434372178,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.AUC_area_ear,-0.2400000000000091,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.decomp_CCI,58.389131059797215,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.decomp_CCI,-16.1,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.decomp_G,1.4116523855838792,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.decomp_G,0.5999999999999999,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.est.decomp_CMI,40.1992165546189,,,percent,"SI-3: H4 margins, high-risk strata first"
+tr.sens.H4.change.decomp_CMI,15.500000000000004,,,points,"SI-3: H4 margins, high-risk strata first minus main analysis"
+tr.sens.H4.N,927184.0,,,count,SI-3
+tr.sens.H4.K,252.0,,,count,SI-3
+tr.sens.H4.max_change,16.1,,,points,SI-3
+tr.sens.H4.max_change_measure,decomp_CCI,,,text,SI-3
+tr.sens.H5.est.prevalence,13.209283338206331,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.est.VPC_ASD_crude,13.432632835762664,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.VPC_ASD_crude,-0.7400000000000002,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.CCI_crude,90.38114830505558,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.CCI_crude,-0.7000000000000028,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.VPC_ASD_std_uncorr,7.429480137673283,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.VPC_ASD_std_uncorr,-0.41999999999999993,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.VPC_ASD_std_corr,7.130742653136619,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.VPC_ASD_std_corr,-0.4900000000000002,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.VPC_A_std_corr,5.217319389503498,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.VPC_A_std_corr,-0.45999999999999996,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.CCI_std_corr,73.16656403535389,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.CCI_std_corr,-1.289999999999992,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.AUC,78.99978883331511,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.AUC,-0.29000000000000625,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.AUC_area,77.51073813919133,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.AUC_area,-0.35999999999999943,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.AUC_s,67.67942093292856,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.AUC_s,-0.2799999999999869,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.AUC_area_ear,64.90664512071427,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.AUC_area_ear,-0.2400000000000091,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.decomp_CCI,73.16656403535393,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.decomp_CCI,-1.2999999999999972,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.decomp_G,1.149697735739245,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.decomp_G,0.30000000000000004,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.est.decomp_CMI,25.68373822890683,,,percent,SI-3: H5 incomplete region-months dropped
+tr.sens.H5.change.decomp_CMI,1.0,,,points,SI-3: H5 incomplete region-months dropped minus main analysis
+tr.sens.H5.N,906355.0,,,count,SI-3
+tr.sens.H5.K,250.0,,,count,SI-3
+tr.sens.H5.max_change,1.2999999999999972,,,points,SI-3
+tr.sens.H5.max_change_measure,decomp_CCI,,,text,SI-3
+tr.sens.H6.est.prevalence,12.06308286322182,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.est.VPC_ASD_crude,12.655344628650091,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.VPC_ASD_crude,-1.5099999999999998,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.CCI_crude,90.18296762083344,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.CCI_crude,-0.8999999999999915,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.VPC_ASD_std_uncorr,7.205269441848464,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.VPC_ASD_std_uncorr,-0.6399999999999997,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.VPC_ASD_std_corr,7.117103020447925,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.VPC_ASD_std_corr,-0.5,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.VPC_A_std_corr,5.182266384252176,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.VPC_A_std_corr,-0.5,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.CCI_std_corr,72.81426683530039,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.CCI_std_corr,-1.6499999999999915,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.AUC,78.98594967892471,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.AUC,-0.30000000000001137,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.AUC_area,77.43228914275718,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.AUC_area,-0.4399999999999977,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.AUC_s,68.05581284304509,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.AUC_s,0.10000000000000853,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.AUC_area_ear,65.1207676171713,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.AUC_area_ear,-0.030000000000001137,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.decomp_CCI,72.81426683530039,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.decomp_CCI,-1.7000000000000028,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.decomp_G,4.42867347260885,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.decomp_G,3.6000000000000005,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.est.decomp_CMI,22.75705969209077,,,percent,SI-3: H6 the 8 regions with masking dropped
+tr.sens.H6.change.decomp_CMI,-1.8999999999999986,,,points,SI-3: H6 the 8 regions with masking dropped minus main analysis
+tr.sens.H6.N,854939.0,,,count,SI-3
+tr.sens.H6.K,156.0,,,count,SI-3
+tr.sens.H6.max_change,3.6000000000000005,,,points,SI-3
+tr.sens.H6.max_change_measure,decomp_G,,,text,SI-3
+tr.sens.PC.est.prevalence,15.54945014192791,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.est.VPC_ASD_crude,14.639105170570604,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.VPC_ASD_crude,0.47000000000000064,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.CCI_crude,91.6175051286533,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.CCI_crude,0.5400000000000063,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.VPC_ASD_std_uncorr,7.074249204322471,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.VPC_ASD_std_uncorr,-0.7799999999999994,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.VPC_ASD_std_corr,6.857285742332785,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.VPC_ASD_std_corr,-0.7599999999999998,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.VPC_A_std_corr,4.909738642608005,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.VPC_A_std_corr,-0.7699999999999996,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.CCI_std_corr,71.5988632688618,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.CCI_std_corr,-2.8599999999999994,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.AUC,78.67610109375931,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.AUC,-0.6099999999999994,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.AUC_area,77.1910314569726,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.AUC_area,-0.6800000000000068,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.AUC_s,66.38837279867576,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.AUC_s,-1.5699999999999932,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.AUC_area_ear,63.335970476164015,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.AUC_area_ear,-1.8100000000000023,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.decomp_CCI,71.5988632688618,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.decomp_CCI,-2.9000000000000057,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.decomp_G,1.0486163390259742,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.decomp_G,0.19999999999999996,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.est.decomp_CMI,27.352520392112233,,,percent,SI-3: patient-chosen long waits added back
+tr.sens.PC.change.decomp_CMI,2.6999999999999993,,,points,SI-3: patient-chosen long waits added back minus main analysis
+tr.sens.PC.N,943789.0,,,count,SI-3
+tr.sens.PC.K,250.0,,,count,SI-3
+tr.sens.PC.max_change,2.9000000000000057,,,points,SI-3
+tr.sens.PC.max_change_measure,decomp_CCI,,,text,SI-3
+tr.sens.max_change,16.1,,,points,SI-3: largest absolute change of any summary measure
+tr.sens.max_change_version,"H4 margins, high-risk strata first",,,text,SI-3
+tr.sens.max_change_measure,decomp_CCI,,,text,SI-3
+fv.cluster.CCI,91.86,84.36,95.26,percent,SI-5
+fv.boot.shift_VPC_ASD_c,0.02,,,points,SI-5 (mean of replicates minus estimate)
+tr.cluster.CCI,74.46,55.05,84.64,percent,SI-5
+tr.boot.shift_VPC_ASD_c,0.23,,,points,SI-5 (mean of replicates minus estimate)
+fv.re.strata.tau2,0.389466438717478,,,variance,SI-4b compare_re()
+fv.re.strata.icc_latent,10.5852411910983,,,percent,SI-4b
+fv.re.strata.icc_band,moderate,,,text,ESS Table 5 band (latent VPC)
+fv.re.strata.mor,1.81354880766515,,,ratio,SI-4b
+fv.re.strata.VPC_re,6.34074302041258,,,percent,"SI-4b (simulation, method B)"
+fv.re.strata.AUC_sm,71.1452762358757,,,percent,SI-4b
+fv.re.strata.AUC_re,71.14524680381969,,,percent,SI-4b
+fv.re.strata.compress,99.9131778177575,,,percent,SI-4b
+fv.re.strata.atten_mean,0.028180965319567902,,,points,SI-4b
+fv.re.strata.atten_max,0.170595142663302,,,points,SI-4b
+fv.re.strata.atten_max_n,1309.0,,,count,SI-4b
+fv.re.strata.K,252.0,,,count,SI-4b
+fv.re.strata.sm.min,3.9506130409753695,,,percent,SI-4b strata
+fv.re.strata.sm.max,46.2388158621451,,,percent,SI-4b strata
+fv.re.strata.sm.range,42.288202821169726,,,points,SI-4b strata
+fv.re.strata.sm.sd,9.672354858983,,,points,SI-4b strata (sd() of R)
+fv.re.strata.sm.flag,176,,,count,"SI-4b strata, classification at the prevalence"
+fv.re.strata.sm.sens,76.1468245023236,,,percent,SI-4b strata
+fv.re.strata.sm.spec,55.219081659424745,,,percent,SI-4b strata
+fv.re.strata.sm.ppv,25.122049607090034,,,percent,SI-4b strata
+fv.re.strata.sm.FN,104761.0,,,count,SI-4b strata
+fv.re.strata.re.min,3.95478336647225,,,percent,SI-4b strata
+fv.re.strata.re.max,46.2062706471216,,,percent,SI-4b strata
+fv.re.strata.re.range,42.25148728064935,,,points,SI-4b strata
+fv.re.strata.re.sd,9.641837931909775,,,points,SI-4b strata (sd() of R)
+fv.re.strata.re.flag,176,,,count,"SI-4b strata, classification at the prevalence"
+fv.re.strata.re.sens,76.1468245023236,,,percent,SI-4b strata
+fv.re.strata.re.spec,55.219081659424745,,,percent,SI-4b strata
+fv.re.strata.re.ppv,25.122049607090034,,,percent,SI-4b strata
+fv.re.strata.re.FN,104761.0,,,count,SI-4b strata
+fv.re.strata.same_classification,1,,,flag,SI-4b strata
+fv.re.strata.absdiff_mean,0.028180965319566854,,,points,SI-4b strata
+fv.re.strata.absdiff_max,0.170595142663299,,,points,SI-4b strata
+fv.re.strata.cls_maxdiff,0.0,,,points,SI-4b strata
+fv.re.strata.auc_diff,2.9432056010136876e-05,,,points,SI-4b
+fv.re.area.tau2,0.358096172601882,,,variance,SI-4b compare_re()
+fv.re.area.icc_latent,9.816328849041,,,percent,SI-4b
+fv.re.area.icc_band,small,,,text,ESS Table 5 band (latent VPC)
+fv.re.area.mor,1.76969671556047,,,ratio,SI-4b
+fv.re.area.VPC_re,5.8483839706978795,,,percent,"SI-4b (simulation, method B)"
+fv.re.area.AUC_sm,70.1756091426464,,,percent,SI-4b
+fv.re.area.AUC_re,70.1756091426464,,,percent,SI-4b
+fv.re.area.compress,99.9871996665919,,,percent,SI-4b
+fv.re.area.atten_mean,0.0022619336443379,,,points,SI-4b
+fv.re.area.atten_max,0.006500305487380791,,,points,SI-4b
+fv.re.area.atten_max_n,27229.0,,,count,SI-4b
+fv.re.area.K,21.0,,,count,SI-4b
+fv.re.area.sm.min,5.27615251219272,,,percent,SI-4b strata
+fv.re.area.sm.max,41.9201183888024,,,percent,SI-4b strata
+fv.re.area.sm.range,36.64396587660968,,,points,SI-4b strata
+fv.re.area.sm.sd,9.557468095157695,,,points,SI-4b strata (sd() of R)
+fv.re.area.sm.flag,15,,,count,"SI-4b strata, classification at the prevalence"
+fv.re.area.sm.sens,81.3142801195835,,,percent,SI-4b strata
+fv.re.area.sm.spec,48.2371846708429,,,percent,SI-4b strata
+fv.re.area.sm.ppv,23.661192265697053,,,percent,SI-4b strata
+fv.re.area.sm.FN,82066.0,,,count,SI-4b strata
+fv.re.area.re.min,5.27664254906665,,,percent,SI-4b strata
+fv.re.area.re.max,41.9159178758702,,,percent,SI-4b strata
+fv.re.area.re.range,36.63927532680355,,,points,SI-4b strata
+fv.re.area.re.sd,9.555022797329759,,,points,SI-4b strata (sd() of R)
+fv.re.area.re.flag,15,,,count,"SI-4b strata, classification at the prevalence"
+fv.re.area.re.sens,81.3142801195835,,,percent,SI-4b strata
+fv.re.area.re.spec,48.2371846708429,,,percent,SI-4b strata
+fv.re.area.re.ppv,23.661192265697053,,,percent,SI-4b strata
+fv.re.area.re.FN,82066.0,,,count,SI-4b strata
+fv.re.area.same_classification,1,,,flag,SI-4b strata
+fv.re.area.absdiff_mean,0.0022619336443348557,,,points,SI-4b strata
+fv.re.area.absdiff_max,0.006500305487400215,,,points,SI-4b strata
+fv.re.area.cls_maxdiff,0.0,,,points,SI-4b strata
+fv.re.area.auc_diff,0.0,,,points,SI-4b
+fv.re.VPC_re_minus_VPCstar,1.1267131150770169,,,points,SI-4b minus SI-2
+tr.re.strata.tau2,0.735873091160305,,,variance,SI-4b compare_re()
+tr.re.strata.icc_latent,18.2791950614384,,,percent,SI-4b
+tr.re.strata.icc_band,moderate,,,text,ESS Table 5 band (latent VPC)
+tr.re.strata.mor,2.26655470298921,,,ratio,SI-4b
+tr.re.strata.VPC_re,11.6344486625016,,,percent,"SI-4b (simulation, method B)"
+tr.re.strata.AUC_sm,79.2876982020438,,,percent,SI-4b
+tr.re.strata.AUC_re,79.2876331066638,,,percent,SI-4b
+tr.re.strata.compress,99.3295530168432,,,percent,SI-4b
+tr.re.strata.atten_mean,0.130936163979955,,,points,SI-4b
+tr.re.strata.atten_max,2.93912029831703,,,points,SI-4b
+tr.re.strata.atten_max_n,18.0,,,count,SI-4b
+tr.re.strata.K,250.0,,,count,SI-4b
+tr.re.strata.sm.min,1.49467649467649,,,percent,SI-4b strata
+tr.re.strata.sm.max,54.083885209713,,,percent,SI-4b strata
+tr.re.strata.sm.range,52.589208715036506,,,points,SI-4b strata
+tr.re.strata.sm.sd,12.28477120700704,,,points,SI-4b strata (sd() of R)
+tr.re.strata.sm.flag,217,,,count,"SI-4b strata, classification at the prevalence"
+tr.re.strata.sm.sens,88.11481536851548,,,percent,SI-4b strata
+tr.re.strata.sm.spec,59.96788095880357,,,percent,SI-4b strata
+tr.re.strata.sm.ppv,25.97945510560113,,,percent,SI-4b strata
+tr.re.strata.sm.FN,15105.0,,,count,SI-4b strata
+tr.re.strata.re.min,1.5356177263958701,,,percent,SI-4b strata
+tr.re.strata.re.max,53.7722436781364,,,percent,SI-4b strata
+tr.re.strata.re.range,52.236625951740535,,,points,SI-4b strata
+tr.re.strata.re.sd,12.154304649039968,,,points,SI-4b strata (sd() of R)
+tr.re.strata.re.flag,218,,,count,"SI-4b strata, classification at the prevalence"
+tr.re.strata.re.sens,88.11874955740375,,,percent,SI-4b strata
+tr.re.strata.re.spec,59.963615148644664,,,percent,SI-4b strata
+tr.re.strata.re.ppv,25.97826465164291,,,percent,SI-4b strata
+tr.re.strata.re.FN,15100.0,,,count,SI-4b strata
+tr.re.strata.same_classification,0,,,flag,SI-4b strata
+tr.re.strata.absdiff_mean,0.13093616397995614,,,points,SI-4b strata
+tr.re.strata.absdiff_max,2.9391202983169995,,,points,SI-4b strata
+tr.re.strata.cls_maxdiff,0.004265810158905481,,,points,SI-4b strata
+tr.re.strata.auc_diff,6.509537999477288e-05,,,points,SI-4b
+tr.re.area.tau2,0.689225639947691,,,variance,SI-4b compare_re()
+tr.re.area.icc_latent,17.3211710795266,,,percent,SI-4b
+tr.re.area.icc_band,moderate,,,text,ESS Table 5 band (latent VPC)
+tr.re.area.mor,2.20758976491269,,,ratio,SI-4b
+tr.re.area.VPC_re,11.0252432556183,,,percent,"SI-4b (simulation, method B)"
+tr.re.area.AUC_sm,77.869595317525,,,percent,SI-4b
+tr.re.area.AUC_re,77.869595317525,,,percent,SI-4b
+tr.re.area.compress,99.9517592559388,,,percent,SI-4b
+tr.re.area.atten_mean,0.00607190897316456,,,points,SI-4b
+tr.re.area.atten_max,0.0225416905288212,,,points,SI-4b
+tr.re.area.atten_max_n,7949.0,,,count,SI-4b
+tr.re.area.K,21.0,,,count,SI-4b
+tr.re.area.sm.min,2.12553535602658,,,percent,SI-4b strata
+tr.re.area.sm.max,50.723361429110604,,,percent,SI-4b strata
+tr.re.area.sm.range,48.59782607308402,,,points,SI-4b strata
+tr.re.area.sm.sd,12.225318091225104,,,points,SI-4b strata (sd() of R)
+tr.re.area.sm.flag,17,,,count,"SI-4b strata, classification at the prevalence"
+tr.re.area.sm.sens,86.60802102430542,,,percent,SI-4b strata
+tr.re.area.sm.spec,60.66182789965309,,,percent,SI-4b strata
+tr.re.area.sm.ppv,25.98404192535587,,,percent,SI-4b strata
+tr.re.area.sm.FN,17020.0,,,count,SI-4b strata
+tr.re.area.re.min,2.12643761839297,,,percent,SI-4b strata
+tr.re.area.re.max,50.70081973858181,,,percent,SI-4b strata
+tr.re.area.re.range,48.57438212018884,,,points,SI-4b strata
+tr.re.area.re.sd,12.218275130280011,,,points,SI-4b strata (sd() of R)
+tr.re.area.re.flag,17,,,count,"SI-4b strata, classification at the prevalence"
+tr.re.area.re.sens,86.60802102430542,,,percent,SI-4b strata
+tr.re.area.re.spec,60.66182789965309,,,percent,SI-4b strata
+tr.re.area.re.ppv,25.98404192535587,,,percent,SI-4b strata
+tr.re.area.re.FN,17020.0,,,count,SI-4b strata
+tr.re.area.same_classification,1,,,flag,SI-4b strata
+tr.re.area.absdiff_mean,0.00607190897315756,,,points,SI-4b strata
+tr.re.area.absdiff_max,0.022541690528798952,,,points,SI-4b strata
+tr.re.area.cls_maxdiff,0.0,,,points,SI-4b strata
+tr.re.area.auc_diff,0.0,,,points,SI-4b
+tr.re.VPC_re_minus_VPCstar,4.011960726516812,,,points,SI-4b minus SI-2
+re.auc_diff_max,6.509537999477288e-05,,,points,SI-4b
+re.cls_diff_max,0.004265810158905481,,,points,SI-4b
+R.all_agree_8dp,1,,,flag,SI-4c: agreement when both values round to the same 8 decimals
+R.max_interval_limit_diff,0.20000000000000284,,,points,SI-4c
+fv.R.n_compared,38,,,count,SI-4c
+fv.R.max_abs_diff,1.1102230246251565e-15,,,difference,SI-4c
+tr.R.n_compared,38,,,count,SI-4c
+tr.R.max_abs_diff,5.995204332975845e-15,,,difference,SI-4c

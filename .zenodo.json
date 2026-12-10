@@ -1,0 +1,39 @@
+{
+  "title": "Waiting times for specialised care in Sweden: data, locked results and reports of a Simple-Means MAIHDA of published statistics (SDB-20261208-vt-specialised)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "description": "<p>Study repository of a Simple-Means MAIHDA of the waiting-time statistics that the National Board of Health and Welfare (Socialstyrelsen) publishes for specialised care in Sweden: long waits (contacts completed after more than 90 days) to first visit and treatment by region, sex and age group, July 2025 to July 2026.</p><p>It holds the published extract (CC0 1.0), the locked specification, the stratum tables, the locked results file, the full report, the report sheet, the data report, the analysis log and the Stata validation kit of the analysis SDB-20261208-vt-specialised, run with smaihda-hub v1.6.0 and the engine smaihda v1.10.0. Every number of the article comes from the locked results file through a key. The README says how to run the analysis again.</p>",
+  "creators": [
+    {
+      "name": "Öberg, Johan",
+      "orcid": "0000-0002-0701-5155",
+      "affiliation": "Unit for Social Epidemiology, Faculty of Medicine, Lund University; Department of Health and Medical Care Management, Region Skåne"
+    },
+    {
+      "name": "Perez Vicente, Raquel",
+      "orcid": "0000-0002-6273-1656",
+      "affiliation": "Unit for Social Epidemiology, Faculty of Medicine, Lund University; Unit for Hand Surgery, Faculty of Medicine, Lund University"
+    },
+    {
+      "name": "Midlöv, Patrik",
+      "orcid": "0000-0002-5871-8731",
+      "affiliation": "Centre for Primary Health Care Research, Region Skåne; Family Medicine and Community Medicine, Faculty of Medicine, Lund University"
+    },
+    {
+      "name": "Merlo, Juan",
+      "orcid": "0000-0001-8379-9708",
+      "affiliation": "Unit for Social Epidemiology, Faculty of Medicine, Lund University; Centre for Primary Health Care Research, Region Skåne"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["MAIHDA", "simple means", "waiting times", "specialised care", "health services research", "intersectionality", "Sweden"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25057073", "relation": "requires", "scheme": "doi", "resource_type": "software"},
+    {"identifier": "10.5281/zenodo.24404839", "relation": "requires", "scheme": "doi", "resource_type": "software"},
+    {"identifier": "https://sdb.socialstyrelsen.se", "relation": "isDerivedFrom", "scheme": "url", "resource_type": "dataset"},
+    {"identifier": "10.64898/2026.08.17.26360592", "relation": "references", "scheme": "doi", "resource_type": "publication-preprint"},
+    {"identifier": "10.64898/2026.10.20.26366006", "relation": "references", "scheme": "doi", "resource_type": "publication-preprint"}
+  ]
+}

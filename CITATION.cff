@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: "If you use these data or results, please cite this repository as below, and the article once it is published."
+title: "Waiting times for specialised care in Sweden: data, locked results and reports of a Simple-Means MAIHDA of published statistics (SDB-20261208-vt-specialised)"
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/Lund-University-Social-Epidemiology/vt-specialised-smaihda"
+abstract: >-
+  Study repository of a Simple-Means MAIHDA of the waiting-time statistics that
+  the National Board of Health and Welfare (Socialstyrelsen) publishes for
+  specialised care in Sweden: long waits (contacts completed after more than
+  90 days) to first visit and treatment by region, sex and age group, July 2025
+  to July 2026. It holds the published extract, the locked specification, the
+  stratum tables, the locked results file, the full report, the report sheet,
+  the data report, the analysis log and the Stata validation kit of the
+  analysis SDB-20261208-vt-specialised, run with smaihda-hub v1.6.0 and the
+  engine smaihda v1.10.0.
+keywords:
+  - MAIHDA
+  - simple means
+  - waiting times
+  - specialised care
+  - health services research
+  - intersectionality
+  - Sweden
+authors:
+  - family-names: Öberg
+    given-names: Johan
+    orcid: "https://orcid.org/0000-0002-0701-5155"
+    affiliation: "Unit for Social Epidemiology, Faculty of Medicine, Lund University; Department of Health and Medical Care Management, Region Skåne"
+  - family-names: Perez Vicente
+    given-names: Raquel
+    orcid: "https://orcid.org/0000-0002-6273-1656"
+    affiliation: "Unit for Social Epidemiology, Faculty of Medicine, Lund University; Unit for Hand Surgery, Faculty of Medicine, Lund University"
+  - family-names: Midlöv
+    given-names: Patrik
+    orcid: "https://orcid.org/0000-0002-5871-8731"
+    affiliation: "Centre for Primary Health Care Research, Region Skåne; Family Medicine and Community Medicine, Faculty of Medicine, Lund University"
+  - family-names: Merlo
+    given-names: Juan
+    orcid: "https://orcid.org/0000-0001-8379-9708"
+    affiliation: "Unit for Social Epidemiology, Faculty of Medicine, Lund University; Centre for Primary Health Care Research, Region Skåne"
+references:
+  - type: software
+    title: "smaihda-hub: an analysis hub for Simple-Means MAIHDA"
+    version: 1.6.0
+    doi: 10.5281/zenodo.25057073
+    repository-code: "https://github.com/Lund-University-Social-Epidemiology/smaihda-hub"
+    authors:
+      - family-names: Öberg
+        given-names: Johan
+      - family-names: Merlo
+        given-names: Juan
+  - type: software
+    title: "smaihda: Simple-Means MAIHDA for binary outcomes in Stata, Python and R"
+    version: 1.10.0
+    doi: 10.5281/zenodo.24404839
+    repository-code: "https://github.com/Lund-University-Social-Epidemiology/smaihda"
+    authors:
+      - family-names: Merlo
+        given-names: Juan
+      - family-names: Bashir
+        given-names: Nasir Z
+      - family-names: Rodriguez-Lopez
+        given-names: Merida
+      - family-names: Khalaf
+        given-names: Kani
+      - family-names: Öberg
+        given-names: Johan
+      - family-names: Perez-Vicente
+        given-names: Raquel
+  - type: database
+    title: "Väntetider till specialiserad vård, Status: Genomförd"
+    url: "https://sdb.socialstyrelsen.se"
+    license: CC0-1.0
+    authors:
+      - name: "Socialstyrelsen (National Board of Health and Welfare)"

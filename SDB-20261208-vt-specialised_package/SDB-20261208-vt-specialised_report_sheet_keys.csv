@@ -1,0 +1,130 @@
+key,written_as,unit,source
+arrays.areas.fv[cntry=AB].area_name,Stockholm,text,results arrays
+arrays.areas.fv[cntry=AC].area_name,Västerbotten,text,results arrays
+arrays.areas.fv[cntry=BD].area_name,Norrbotten,text,results arrays
+arrays.areas.fv[cntry=C].area_name,Uppsala,text,results arrays
+arrays.areas.fv[cntry=D].area_name,Södermanland,text,results arrays
+arrays.areas.fv[cntry=E].area_name,Östergötland,text,results arrays
+arrays.areas.fv[cntry=F].area_name,Jönköping,text,results arrays
+arrays.areas.fv[cntry=G].area_name,Kronoberg,text,results arrays
+arrays.areas.fv[cntry=H].area_name,Kalmar,text,results arrays
+arrays.areas.fv[cntry=I].area_name,Gotland,text,results arrays
+arrays.areas.fv[cntry=K].area_name,Blekinge,text,results arrays
+arrays.areas.fv[cntry=M].area_name,Skåne,text,results arrays
+arrays.areas.fv[cntry=N].area_name,Halland,text,results arrays
+arrays.areas.fv[cntry=O].area_name,Västra Götaland,text,results arrays
+arrays.areas.fv[cntry=S].area_name,Värmland,text,results arrays
+arrays.areas.fv[cntry=T].area_name,Örebro,text,results arrays
+arrays.areas.fv[cntry=U].area_name,Västmanland,text,results arrays
+arrays.areas.fv[cntry=W].area_name,Dalarna,text,results arrays
+arrays.areas.fv[cntry=X].area_name,Gävleborg,text,results arrays
+arrays.areas.fv[cntry=Y].area_name,Västernorrland,text,results arrays
+arrays.areas.fv[cntry=Z].area_name,Jämtland Härjedalen,text,results arrays
+arrays.areas.tr[cntry=AB].area_name,Stockholm,text,results arrays
+arrays.areas.tr[cntry=AC].area_name,Västerbotten,text,results arrays
+arrays.areas.tr[cntry=BD].area_name,Norrbotten,text,results arrays
+arrays.areas.tr[cntry=C].area_name,Uppsala,text,results arrays
+arrays.areas.tr[cntry=D].area_name,Södermanland,text,results arrays
+arrays.areas.tr[cntry=E].area_name,Östergötland,text,results arrays
+arrays.areas.tr[cntry=F].area_name,Jönköping,text,results arrays
+arrays.areas.tr[cntry=G].area_name,Kronoberg,text,results arrays
+arrays.areas.tr[cntry=H].area_name,Kalmar,text,results arrays
+arrays.areas.tr[cntry=I].area_name,Gotland,text,results arrays
+arrays.areas.tr[cntry=K].area_name,Blekinge,text,results arrays
+arrays.areas.tr[cntry=M].area_name,Skåne,text,results arrays
+arrays.areas.tr[cntry=N].area_name,Halland,text,results arrays
+arrays.areas.tr[cntry=O].area_name,Västra Götaland,text,results arrays
+arrays.areas.tr[cntry=S].area_name,Värmland,text,results arrays
+arrays.areas.tr[cntry=T].area_name,Örebro,text,results arrays
+arrays.areas.tr[cntry=U].area_name,Västmanland,text,results arrays
+arrays.areas.tr[cntry=W].area_name,Dalarna,text,results arrays
+arrays.areas.tr[cntry=X].area_name,Gävleborg,text,results arrays
+arrays.areas.tr[cntry=Y].area_name,Västernorrland,text,results arrays
+arrays.areas.tr[cntry=Z].area_name,Jämtland Härjedalen,text,results arrays
+arrays.breaks[index=0].period,September 2025,text,results arrays
+arrays.breaks[index=1].period,October 2025,text,results arrays
+arrays.breaks[index=2].period,November 2025,text,results arrays
+build.extract_date,17 September 2026,date,spec source.extract_date
+fv.AUC,71.1,percent,engine v1.10.0: AUC
+fv.AUC_area,70.2,percent,engine v1.10.0: AUC_area
+fv.AUC_area_s,65.0,percent,engine v1.10.0: AUC_area_s
+fv.AUC_s,65.6,percent,engine v1.10.0: AUC_s
+fv.CCI,91.9,percent,engine v1.10.0: CCI
+fv.CMI,6.7,percent,engine v1.10.0: CMI
+fv.G,1.4,percent,engine v1.10.0: G
+fv.K_all,252,count,engine
+fv.N,"2,665,119",count,engine
+fv.VPC_ASD_c,5.2,percent,engine v1.10.0: VPC_ASD_c
+fv.band.AUC,moderate,text,ESS Table 5 band of AUC
+fv.band.AUC_area,moderate,text,ESS Table 5 band of AUC_area
+fv.band.AUC_area_s,small,text,ESS Table 5 band of AUC_area_s
+fv.band.AUC_s,small,text,ESS Table 5 band of AUC_s
+fv.build.area_periods_nonreported,3,count,data report
+fv.d.FN_share,23.9,percent,SI-2c
+fv.d.K_std,252,count,SI-2c
+fv.d.crude_max,41.9,percent,SI-2c
+fv.d.crude_max_area,Västerbotten,text,SI-2c
+fv.d.crude_min,5.3,percent,SI-2c
+fv.d.crude_min_area,Stockholm,text,SI-2c
+fv.d.flag_share_individuals,49.9,percent,SI-2c
+fv.d.gamma_msq_top_sd,8,stratum,SI-2c
+fv.d.gamma_sig,173,count,SI-2c
+fv.d.gamma_sig_chance,12.6,count,SI-2c
+fv.d.n_areas,21,count,SI-2c
+fv.d.sd_pooled_max,18.1,percent,SI-2c
+fv.d.sd_pooled_max_sd,11,stratum,SI-2c
+fv.d.sd_pooled_min,13.4,percent,SI-2c
+fv.d.sd_pooled_min_sd,8,stratum,SI-2c
+fv.prevalence,16.5,percent,engine
+fv.sens,76.1,percent,engine classify()
+meta.engine.version,1.10.0,meta,results meta
+meta.id,SDB-20261208-vt-specialised,meta,results meta
+meta.spec.locked_at,2026-12-08,meta,results meta
+meta.toolkit.version,1.6.0,meta,results meta
+periods.analysis_first,July 2025,period,"data report, periods of the analysis"
+periods.analysis_last,July 2026,period,"data report, periods of the analysis"
+periods.analysis_n,13,count,"data report, periods of the analysis"
+sd.labels,"Men, 0–17 | Men, 18–34 | Men, 35–49 | Men, 50–64 | Men, 65–79 | Men, 80+ | Women, 0–17 | Women, 18–34 | Women, 35–49 | Women, 50–64 | Women, 65–79 | Women, 80+",json,"spec, display labels"
+sd.words,men aged 0–17 | men aged 80 and over | women aged 18–34 | women aged 65–79,json,"spec, category texts"
+spec.report.case_definition,"A long wait is a contact completed after more than 90 days, the limit of the care guarantee.",text,results arrays
+spec.report.data_note,"The unit is the completed care contact, so a person with several contacts counts once per contact. Long wait is the inverse of the published indicator, which reports the share completed within 90 days.",text,results arrays
+spec.report.title,"Long waits in Swedish specialised care by region, sex and age",text,results arrays
+spec.source.breaks.0.event,new record system,text,results arrays
+spec.source.breaks.1.event,new record system,text,results arrays
+spec.source.breaks.2.event,new record system,text,results arrays
+spec.source.dataset,"Väntetider till specialiserad vård, Status: Genomförd",text,results arrays
+spec.source.licence,CC0 1.0,text,results arrays
+tr.AUC,79.3,percent,engine v1.10.0: AUC
+tr.AUC_area,77.9,percent,engine v1.10.0: AUC_area
+tr.AUC_area_s,67.5,percent,engine v1.10.0: AUC_area_s
+tr.AUC_s,68.0,percent,engine v1.10.0: AUC_s
+tr.CCI,74.5,percent,engine v1.10.0: CCI
+tr.CMI,24.7,percent,engine v1.10.0: CMI
+tr.G,0.8,percent,engine v1.10.0: G
+tr.K_all,250,count,engine
+tr.N,"924,126",count,engine
+tr.VPC_ASD_c,7.6,percent,engine v1.10.0: VPC_ASD_c
+tr.band.AUC,very large,text,ESS Table 5 band of AUC
+tr.band.AUC_area,very large,text,ESS Table 5 band of AUC_area
+tr.band.AUC_area_s,moderate,text,ESS Table 5 band of AUC_area_s
+tr.band.AUC_s,moderate,text,ESS Table 5 band of AUC_s
+tr.build.area_periods_nonreported,2,count,data report
+tr.build.empty_strata,2,count,data report
+tr.build.masked_n,"3,059",count,data report
+tr.build.masked_share,0.33,percent,data report
+tr.d.FN_share,11.9,percent,SI-2c
+tr.d.K_std,250,count,SI-2c
+tr.d.crude_max,50.7,percent,SI-2c
+tr.d.crude_max_area,Västerbotten,text,SI-2c
+tr.d.crude_min,2.1,percent,SI-2c
+tr.d.crude_min_area,Stockholm,text,SI-2c
+tr.d.flag_share_individuals,46.6,percent,SI-2c
+tr.d.gamma_msq_top_sd,1,stratum,SI-2c
+tr.d.gamma_sig,163,count,SI-2c
+tr.d.gamma_sig_chance,12.5,count,SI-2c
+tr.d.sd_pooled_max,17.1,percent,SI-2c
+tr.d.sd_pooled_max_sd,1,stratum,SI-2c
+tr.d.sd_pooled_min,12.2,percent,SI-2c
+tr.d.sd_pooled_min_sd,6,stratum,SI-2c
+tr.prevalence,13.8,percent,engine
+tr.sens,88.1,percent,engine classify()

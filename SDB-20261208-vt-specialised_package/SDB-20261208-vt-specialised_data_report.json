@@ -1,0 +1,5753 @@
+{
+ "id": "SDB-20261208-vt-specialised",
+ "source": {
+  "profile": "socialstyrelsen_sdb",
+  "publisher": "Socialstyrelsen",
+  "dataset": "Väntetider till specialiserad vård, Status: Genomförd",
+  "title_startswith": "Väntetider till specialiserad vård, Status: Genomförd",
+  "url": "https://sdb.socialstyrelsen.se",
+  "extract_date": "2026-09-17",
+  "legal_status": "Statistics published in aggregated form by Socialstyrelsen in its statistical database",
+  "licence": "CC0 1.0",
+  "files": [
+   {
+    "path": "input/Statistikdatabasen_2026-09-17 14_01_28.xlsx",
+    "sha256": "bb8f7dcaa3b170de02f52c9f767b7fe1e8c491536de7aea513f17f6a41695eac"
+   }
+  ],
+  "measures": [
+   "Antal med väntetid inom 90 dagar",
+   "Antal med väntetid över 90 dagar",
+   "Antal med väntetid inom 180 dagar",
+   "Totalt antal",
+   "Antal där patienten valt att vänta längre"
+  ],
+  "identities": [
+   "Antal med väntetid inom 90 dagar + Antal med väntetid över 90 dagar = Totalt antal"
+  ],
+  "breaks": [
+   {
+    "areas": [
+     "Södermanland"
+    ],
+    "first_period": "2025-09",
+    "event": "new record system",
+    "source": "Socialstyrelsen e-mail of 5 November 2026"
+   },
+   {
+    "areas": [
+     "Dalarna"
+    ],
+    "first_period": "2025-10",
+    "event": "new record system",
+    "source": "Socialstyrelsen e-mail of 5 November 2026"
+   },
+   {
+    "areas": [
+     "Blekinge"
+    ],
+    "first_period": "2025-11",
+    "event": "new record system",
+    "source": "Socialstyrelsen e-mail of 5 November 2026"
+   }
+  ],
+  "documents": [
+   {
+    "path": "docs/statistik-register-vantetidsdatabasen-metadata.xlsx",
+    "description": "The variables, definitions and code lists of the register Väntetidsdatabasen (Socialstyrelsen)",
+    "licence": "Not stated by the publisher"
+   }
+  ]
+ },
+ "settings": {
+  "minn": 10,
+  "B": 2000,
+  "seed": 2026,
+  "bootstrap": "within-context",
+  "interval": "recentred and truncated percentile",
+  "threshold": "crude overall share",
+  "small_stratum": 30,
+  "anomaly": {
+   "rule": "national_share",
+   "low": 0.5,
+   "high": 2.0
+  },
+  "anomaly_share": {
+   "z": 3,
+   "min_pp": 5
+  }
+ },
+ "checks": {
+  "periods_in_source": [
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07"
+  ],
+  "symbols_all_cells": {
+   "int": 58130,
+   "X": 1405,
+   "--": 525
+  },
+  "margins_built": null,
+  "index_columns_found": 4,
+  "left_out_areas": [],
+  "fv": {
+   "K_n_gt_0": 252,
+   "K_grid": 252,
+   "N": 2665119,
+   "cases": 439191,
+   "share_pct": 16.48,
+   "share_exact": 0.16479226631156058,
+   "periods_in_analysis": [
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07"
+   ],
+   "n_periods_in_analysis": 13,
+   "empty_strata": [],
+   "strata_below_minn": [],
+   "smallest_stratum": {
+    "area_label": "Gotland",
+    "strata_sociodem_id": 2,
+    "n": 1309
+   },
+   "checksums_expected": {
+    "K": 252,
+    "N": 2665119,
+    "cases": 439191,
+    "share_pct": 16.48
+   },
+   "checksum_pass": true,
+   "published_national_total": 2665119,
+   "published_national_cases": 439191,
+   "area_periods": 273,
+   "area_periods_nonreported": 3,
+   "area_periods_nonreported_list": [
+    [
+     "Blekinge",
+     "2025-11"
+    ],
+    [
+     "Blekinge",
+     "2025-12"
+    ],
+    [
+     "Västerbotten",
+     "2026-07"
+    ]
+   ],
+   "area_periods_reported": 270,
+   "area_periods_masking": 0,
+   "stratum_periods_masked": 0,
+   "stratum_periods_unreported": 36,
+   "masked_n": 0,
+   "masked_cases": 0,
+   "masked_share_pct": 0.0,
+   "national_reconciliation_pass": true,
+   "periods_per_area": {
+    "Stockholm": 13,
+    "Uppsala": 13,
+    "Södermanland": 13,
+    "Östergötland": 13,
+    "Jönköping": 13,
+    "Kronoberg": 13,
+    "Kalmar": 13,
+    "Gotland": 13,
+    "Blekinge": 11,
+    "Skåne": 13,
+    "Halland": 13,
+    "Västra Götaland": 13,
+    "Värmland": 13,
+    "Örebro": 13,
+    "Västmanland": 13,
+    "Dalarna": 13,
+    "Gävleborg": 13,
+    "Västernorrland": 13,
+    "Jämtland Härjedalen": 13,
+    "Västerbotten": 12,
+    "Norrbotten": 13
+   },
+   "additivity_checked": 270,
+   "additivity_pass": 270,
+   "additivity_fail": [],
+   "anomaly_flags": 1,
+   "anomaly_share_flags": 24,
+   "level_shifts": 3,
+   "level_shift_flags": 2,
+   "share_by_area_period": [
+    {
+     "area_label": "Stockholm",
+     "period": "2025-07",
+     "n": 52820,
+     "cases": 1364
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-08",
+     "n": 62379,
+     "cases": 4423
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-09",
+     "n": 79168,
+     "cases": 6874
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-10",
+     "n": 80419,
+     "cases": 5651
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-11",
+     "n": 73656,
+     "cases": 3679
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-12",
+     "n": 66859,
+     "cases": 2743
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-01",
+     "n": 70179,
+     "cases": 4018
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-02",
+     "n": 71639,
+     "cases": 4226
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-03",
+     "n": 81464,
+     "cases": 4343
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-04",
+     "n": 72783,
+     "cases": 3022
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-05",
+     "n": 71236,
+     "cases": 2915
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-06",
+     "n": 72697,
+     "cases": 3135
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-07",
+     "n": 48314,
+     "cases": 1283
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-07",
+     "n": 6389,
+     "cases": 737
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-08",
+     "n": 8175,
+     "cases": 1640
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-09",
+     "n": 10989,
+     "cases": 2468
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-10",
+     "n": 11084,
+     "cases": 2344
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-11",
+     "n": 10716,
+     "cases": 1881
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-12",
+     "n": 9203,
+     "cases": 1318
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-01",
+     "n": 10018,
+     "cases": 1734
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-02",
+     "n": 10066,
+     "cases": 1850
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-03",
+     "n": 11395,
+     "cases": 1897
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-04",
+     "n": 10701,
+     "cases": 1503
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-05",
+     "n": 10499,
+     "cases": 1437
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-06",
+     "n": 10773,
+     "cases": 1442
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-07",
+     "n": 6197,
+     "cases": 556
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-07",
+     "n": 4408,
+     "cases": 663
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-08",
+     "n": 4931,
+     "cases": 958
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-09",
+     "n": 1708,
+     "cases": 492
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-10",
+     "n": 4947,
+     "cases": 1461
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-11",
+     "n": 5041,
+     "cases": 1375
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-12",
+     "n": 4984,
+     "cases": 1359
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-01",
+     "n": 5180,
+     "cases": 1494
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-02",
+     "n": 5011,
+     "cases": 1471
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-03",
+     "n": 5339,
+     "cases": 1333
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-04",
+     "n": 5039,
+     "cases": 1073
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-05",
+     "n": 4403,
+     "cases": 922
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-06",
+     "n": 5254,
+     "cases": 1077
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-07",
+     "n": 3841,
+     "cases": 785
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-07",
+     "n": 5294,
+     "cases": 1072
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-08",
+     "n": 6568,
+     "cases": 2007
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-09",
+     "n": 8406,
+     "cases": 2994
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-10",
+     "n": 8940,
+     "cases": 2677
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-11",
+     "n": 8079,
+     "cases": 1966
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-12",
+     "n": 7325,
+     "cases": 1503
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-01",
+     "n": 7694,
+     "cases": 1766
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-02",
+     "n": 7668,
+     "cases": 1623
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-03",
+     "n": 8562,
+     "cases": 1844
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-04",
+     "n": 7818,
+     "cases": 1470
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-05",
+     "n": 7173,
+     "cases": 1300
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-06",
+     "n": 7844,
+     "cases": 1204
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-07",
+     "n": 5367,
+     "cases": 856
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-07",
+     "n": 3752,
+     "cases": 451
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-08",
+     "n": 4983,
+     "cases": 919
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-09",
+     "n": 5882,
+     "cases": 1336
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-10",
+     "n": 6607,
+     "cases": 1211
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-11",
+     "n": 5954,
+     "cases": 502
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-12",
+     "n": 5500,
+     "cases": 335
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-01",
+     "n": 5293,
+     "cases": 480
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-02",
+     "n": 5437,
+     "cases": 593
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-03",
+     "n": 6477,
+     "cases": 729
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-04",
+     "n": 5503,
+     "cases": 448
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-05",
+     "n": 5261,
+     "cases": 383
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-06",
+     "n": 5503,
+     "cases": 422
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-07",
+     "n": 3639,
+     "cases": 338
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-07",
+     "n": 1757,
+     "cases": 130
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-08",
+     "n": 2135,
+     "cases": 308
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-09",
+     "n": 2720,
+     "cases": 497
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-10",
+     "n": 2700,
+     "cases": 416
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-11",
+     "n": 2646,
+     "cases": 312
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-12",
+     "n": 2446,
+     "cases": 276
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-01",
+     "n": 2488,
+     "cases": 370
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-02",
+     "n": 2691,
+     "cases": 461
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-03",
+     "n": 2973,
+     "cases": 429
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-04",
+     "n": 2521,
+     "cases": 236
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-05",
+     "n": 2412,
+     "cases": 251
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-06",
+     "n": 2626,
+     "cases": 253
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-07",
+     "n": 1738,
+     "cases": 186
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-07",
+     "n": 3391,
+     "cases": 592
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-08",
+     "n": 3538,
+     "cases": 709
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-09",
+     "n": 4313,
+     "cases": 906
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-10",
+     "n": 4471,
+     "cases": 824
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-11",
+     "n": 3906,
+     "cases": 419
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-12",
+     "n": 3755,
+     "cases": 464
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-01",
+     "n": 4184,
+     "cases": 680
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-02",
+     "n": 4121,
+     "cases": 779
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-03",
+     "n": 4440,
+     "cases": 715
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-04",
+     "n": 4084,
+     "cases": 566
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-05",
+     "n": 3791,
+     "cases": 570
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-06",
+     "n": 4389,
+     "cases": 707
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-07",
+     "n": 3259,
+     "cases": 539
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-07",
+     "n": 2210,
+     "cases": 297
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-08",
+     "n": 1994,
+     "cases": 259
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-09",
+     "n": 2125,
+     "cases": 370
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-10",
+     "n": 2268,
+     "cases": 249
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-11",
+     "n": 2052,
+     "cases": 184
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-12",
+     "n": 1709,
+     "cases": 155
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-01",
+     "n": 1890,
+     "cases": 267
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-02",
+     "n": 2051,
+     "cases": 359
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-03",
+     "n": 2505,
+     "cases": 419
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-04",
+     "n": 1969,
+     "cases": 224
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-05",
+     "n": 2011,
+     "cases": 188
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-06",
+     "n": 2130,
+     "cases": 242
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-07",
+     "n": 2315,
+     "cases": 219
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-07",
+     "n": 2598,
+     "cases": 615
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-08",
+     "n": 3397,
+     "cases": 1243
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-09",
+     "n": 4149,
+     "cases": 1351
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-10",
+     "n": 4032,
+     "cases": 983
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-01",
+     "n": 3288,
+     "cases": 626
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-02",
+     "n": 3519,
+     "cases": 1008
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-03",
+     "n": 3861,
+     "cases": 953
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-04",
+     "n": 3320,
+     "cases": 711
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-05",
+     "n": 3259,
+     "cases": 736
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-06",
+     "n": 3002,
+     "cases": 707
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-07",
+     "n": 2152,
+     "cases": 455
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-07",
+     "n": 16739,
+     "cases": 3344
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-08",
+     "n": 18293,
+     "cases": 5033
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-09",
+     "n": 24583,
+     "cases": 7455
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-10",
+     "n": 24306,
+     "cases": 6429
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-11",
+     "n": 22654,
+     "cases": 4846
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-12",
+     "n": 21148,
+     "cases": 4133
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-01",
+     "n": 21447,
+     "cases": 4449
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-02",
+     "n": 22430,
+     "cases": 4771
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-03",
+     "n": 25029,
+     "cases": 5035
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-04",
+     "n": 22471,
+     "cases": 3701
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-05",
+     "n": 21767,
+     "cases": 3409
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-06",
+     "n": 23185,
+     "cases": 3622
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-07",
+     "n": 16802,
+     "cases": 2380
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-07",
+     "n": 3292,
+     "cases": 465
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-08",
+     "n": 3892,
+     "cases": 786
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-09",
+     "n": 5436,
+     "cases": 1253
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-10",
+     "n": 5553,
+     "cases": 1190
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-11",
+     "n": 5583,
+     "cases": 800
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-12",
+     "n": 5752,
+     "cases": 859
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-01",
+     "n": 6030,
+     "cases": 950
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-02",
+     "n": 5813,
+     "cases": 835
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-03",
+     "n": 6900,
+     "cases": 816
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-04",
+     "n": 6517,
+     "cases": 691
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-05",
+     "n": 5618,
+     "cases": 604
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-06",
+     "n": 6639,
+     "cases": 603
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-07",
+     "n": 4638,
+     "cases": 364
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-07",
+     "n": 19835,
+     "cases": 2640
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-08",
+     "n": 27214,
+     "cases": 6089
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-09",
+     "n": 35847,
+     "cases": 9682
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-10",
+     "n": 36231,
+     "cases": 8073
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-11",
+     "n": 33048,
+     "cases": 5810
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-12",
+     "n": 29092,
+     "cases": 4199
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-01",
+     "n": 28958,
+     "cases": 4936
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-02",
+     "n": 31125,
+     "cases": 5660
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-03",
+     "n": 34039,
+     "cases": 6090
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-04",
+     "n": 31129,
+     "cases": 4572
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-05",
+     "n": 29458,
+     "cases": 4630
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-06",
+     "n": 30462,
+     "cases": 4278
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-07",
+     "n": 18641,
+     "cases": 2145
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-07",
+     "n": 2702,
+     "cases": 707
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-08",
+     "n": 3851,
+     "cases": 1547
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-09",
+     "n": 4527,
+     "cases": 1870
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-10",
+     "n": 4297,
+     "cases": 1430
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-11",
+     "n": 3925,
+     "cases": 1240
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-12",
+     "n": 3441,
+     "cases": 776
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-01",
+     "n": 3920,
+     "cases": 1231
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-02",
+     "n": 4055,
+     "cases": 1482
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-03",
+     "n": 4381,
+     "cases": 1294
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-04",
+     "n": 3940,
+     "cases": 1196
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-05",
+     "n": 3761,
+     "cases": 1127
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-06",
+     "n": 3969,
+     "cases": 1121
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-07",
+     "n": 2474,
+     "cases": 573
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-07",
+     "n": 4088,
+     "cases": 1230
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-08",
+     "n": 4506,
+     "cases": 1893
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-09",
+     "n": 6216,
+     "cases": 2753
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-10",
+     "n": 6367,
+     "cases": 2394
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-11",
+     "n": 5984,
+     "cases": 1950
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-12",
+     "n": 5463,
+     "cases": 1540
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-01",
+     "n": 5904,
+     "cases": 2129
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-02",
+     "n": 5799,
+     "cases": 2147
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-03",
+     "n": 6183,
+     "cases": 2283
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-04",
+     "n": 6318,
+     "cases": 2137
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-05",
+     "n": 5508,
+     "cases": 1705
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-06",
+     "n": 5742,
+     "cases": 1617
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-07",
+     "n": 3923,
+     "cases": 1051
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-07",
+     "n": 3471,
+     "cases": 450
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-08",
+     "n": 4997,
+     "cases": 1032
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-09",
+     "n": 6660,
+     "cases": 1811
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-10",
+     "n": 6816,
+     "cases": 1587
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-11",
+     "n": 6296,
+     "cases": 1250
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-12",
+     "n": 5647,
+     "cases": 816
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-01",
+     "n": 5740,
+     "cases": 1002
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-02",
+     "n": 6146,
+     "cases": 1072
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-03",
+     "n": 6508,
+     "cases": 1058
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-04",
+     "n": 6187,
+     "cases": 788
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-05",
+     "n": 5754,
+     "cases": 788
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-06",
+     "n": 6070,
+     "cases": 676
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-07",
+     "n": 3835,
+     "cases": 360
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-07",
+     "n": 4350,
+     "cases": 689
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-08",
+     "n": 5666,
+     "cases": 1339
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-09",
+     "n": 6830,
+     "cases": 1875
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-10",
+     "n": 4230,
+     "cases": 859
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-11",
+     "n": 3888,
+     "cases": 938
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-12",
+     "n": 4152,
+     "cases": 1118
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-01",
+     "n": 4544,
+     "cases": 1623
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-02",
+     "n": 4927,
+     "cases": 1812
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-03",
+     "n": 5624,
+     "cases": 2008
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-04",
+     "n": 4804,
+     "cases": 1449
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-05",
+     "n": 4733,
+     "cases": 1545
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-06",
+     "n": 4505,
+     "cases": 1258
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-07",
+     "n": 3101,
+     "cases": 907
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-07",
+     "n": 3846,
+     "cases": 1225
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-08",
+     "n": 4442,
+     "cases": 1740
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-09",
+     "n": 5929,
+     "cases": 2441
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-10",
+     "n": 5566,
+     "cases": 1971
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-11",
+     "n": 5290,
+     "cases": 1762
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-12",
+     "n": 4719,
+     "cases": 1478
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-01",
+     "n": 5431,
+     "cases": 1712
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-02",
+     "n": 5445,
+     "cases": 1867
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-03",
+     "n": 5510,
+     "cases": 1621
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-04",
+     "n": 4606,
+     "cases": 1303
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-05",
+     "n": 4414,
+     "cases": 1251
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-06",
+     "n": 4558,
+     "cases": 1307
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-07",
+     "n": 3366,
+     "cases": 787
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-07",
+     "n": 3277,
+     "cases": 860
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-08",
+     "n": 4126,
+     "cases": 1454
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-09",
+     "n": 5675,
+     "cases": 2389
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-10",
+     "n": 5564,
+     "cases": 2160
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-11",
+     "n": 5367,
+     "cases": 2027
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-12",
+     "n": 4491,
+     "cases": 1409
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-01",
+     "n": 4456,
+     "cases": 1452
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-02",
+     "n": 4989,
+     "cases": 1706
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-03",
+     "n": 5020,
+     "cases": 1500
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-04",
+     "n": 4585,
+     "cases": 1071
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-05",
+     "n": 4329,
+     "cases": 1186
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-06",
+     "n": 4145,
+     "cases": 862
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-07",
+     "n": 2949,
+     "cases": 586
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-07",
+     "n": 1812,
+     "cases": 307
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-08",
+     "n": 2293,
+     "cases": 781
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-09",
+     "n": 2951,
+     "cases": 1130
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-10",
+     "n": 2849,
+     "cases": 888
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-11",
+     "n": 2901,
+     "cases": 880
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-12",
+     "n": 2429,
+     "cases": 607
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-01",
+     "n": 2875,
+     "cases": 887
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-02",
+     "n": 3235,
+     "cases": 1098
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-03",
+     "n": 3249,
+     "cases": 1014
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-04",
+     "n": 2855,
+     "cases": 706
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-05",
+     "n": 2571,
+     "cases": 626
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-06",
+     "n": 2726,
+     "cases": 613
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-07",
+     "n": 2110,
+     "cases": 428
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-07",
+     "n": 2657,
+     "cases": 591
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-08",
+     "n": 4126,
+     "cases": 1965
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-09",
+     "n": 6280,
+     "cases": 3393
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-10",
+     "n": 6267,
+     "cases": 2933
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-11",
+     "n": 5892,
+     "cases": 2418
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-12",
+     "n": 4870,
+     "cases": 1730
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-01",
+     "n": 5205,
+     "cases": 2095
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-02",
+     "n": 6123,
+     "cases": 2736
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-03",
+     "n": 6557,
+     "cases": 2995
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-04",
+     "n": 6068,
+     "cases": 2302
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-05",
+     "n": 5834,
+     "cases": 2339
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-06",
+     "n": 4992,
+     "cases": 1697
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-07",
+     "n": 2022,
+     "cases": 452
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-08",
+     "n": 3046,
+     "cases": 1157
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-09",
+     "n": 3895,
+     "cases": 1797
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-10",
+     "n": 4298,
+     "cases": 1788
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-11",
+     "n": 3916,
+     "cases": 1511
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-12",
+     "n": 3423,
+     "cases": 1077
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-01",
+     "n": 3681,
+     "cases": 1316
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-02",
+     "n": 4097,
+     "cases": 1584
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-03",
+     "n": 4113,
+     "cases": 1509
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-04",
+     "n": 3659,
+     "cases": 1181
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-05",
+     "n": 3640,
+     "cases": 1175
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-06",
+     "n": 3533,
+     "cases": 954
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-07",
+     "n": 1919,
+     "cases": 454
+    }
+   ]
+  },
+  "tr": {
+   "K_n_gt_0": 250,
+   "K_grid": 252,
+   "N": 924126,
+   "cases": 127091,
+   "share_pct": 13.75,
+   "share_exact": 0.13752561880089945,
+   "periods_in_analysis": [
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07"
+   ],
+   "n_periods_in_analysis": 13,
+   "empty_strata": [
+    {
+     "area_label": "Gävleborg",
+     "strata_sociodem_id": 1
+    },
+    {
+     "area_label": "Gävleborg",
+     "strata_sociodem_id": 7
+    }
+   ],
+   "strata_below_minn": [],
+   "smallest_stratum": {
+    "area_label": "Västerbotten",
+    "strata_sociodem_id": 7,
+    "n": 18
+   },
+   "checksums_expected": {
+    "K": 250,
+    "N": 924126,
+    "cases": 127091,
+    "share_pct": 13.75
+   },
+   "checksum_pass": true,
+   "published_national_total": 927185,
+   "published_national_cases": 127985,
+   "area_periods": 273,
+   "area_periods_nonreported": 2,
+   "area_periods_nonreported_list": [
+    [
+     "Blekinge",
+     "2025-11"
+    ],
+    [
+     "Västerbotten",
+     "2026-07"
+    ]
+   ],
+   "area_periods_reported": 271,
+   "area_periods_masking": 49,
+   "stratum_periods_masked": 229,
+   "stratum_periods_unreported": 24,
+   "masked_n": 3059,
+   "masked_cases": 894,
+   "masked_share_pct": 0.3299233702012004,
+   "national_reconciliation_pass": true,
+   "periods_per_area": {
+    "Stockholm": 13,
+    "Uppsala": 13,
+    "Södermanland": 13,
+    "Östergötland": 13,
+    "Jönköping": 13,
+    "Kronoberg": 13,
+    "Kalmar": 13,
+    "Gotland": 13,
+    "Blekinge": 12,
+    "Skåne": 13,
+    "Halland": 13,
+    "Västra Götaland": 13,
+    "Värmland": 13,
+    "Örebro": 13,
+    "Västmanland": 13,
+    "Dalarna": 13,
+    "Gävleborg": 13,
+    "Västernorrland": 13,
+    "Jämtland Härjedalen": 13,
+    "Västerbotten": 12,
+    "Norrbotten": 13
+   },
+   "additivity_checked": 222,
+   "additivity_pass": 222,
+   "additivity_fail": [],
+   "anomaly_flags": 10,
+   "anomaly_share_flags": 60,
+   "level_shifts": 3,
+   "level_shift_flags": 1,
+   "share_by_area_period": [
+    {
+     "area_label": "Stockholm",
+     "period": "2025-07",
+     "n": 19172,
+     "cases": 227
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-08",
+     "n": 27780,
+     "cases": 945
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-09",
+     "n": 37755,
+     "cases": 1374
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-10",
+     "n": 40221,
+     "cases": 1192
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-11",
+     "n": 37657,
+     "cases": 797
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2025-12",
+     "n": 32652,
+     "cases": 597
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-01",
+     "n": 31392,
+     "cases": 590
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-02",
+     "n": 34108,
+     "cases": 538
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-03",
+     "n": 39509,
+     "cases": 760
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-04",
+     "n": 35127,
+     "cases": 513
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-05",
+     "n": 33895,
+     "cases": 657
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-06",
+     "n": 33764,
+     "cases": 603
+    },
+    {
+     "area_label": "Stockholm",
+     "period": "2026-07",
+     "n": 18650,
+     "cases": 170
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-07",
+     "n": 737,
+     "cases": 110
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-08",
+     "n": 1107,
+     "cases": 301
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-09",
+     "n": 1672,
+     "cases": 516
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-10",
+     "n": 1744,
+     "cases": 433
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-11",
+     "n": 1538,
+     "cases": 329
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2025-12",
+     "n": 1407,
+     "cases": 230
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-01",
+     "n": 1684,
+     "cases": 345
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-02",
+     "n": 2028,
+     "cases": 433
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-03",
+     "n": 2017,
+     "cases": 346
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-04",
+     "n": 1881,
+     "cases": 268
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-05",
+     "n": 1838,
+     "cases": 287
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-06",
+     "n": 1545,
+     "cases": 196
+    },
+    {
+     "area_label": "Uppsala",
+     "period": "2026-07",
+     "n": 710,
+     "cases": 83
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-07",
+     "n": 384,
+     "cases": 93
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-08",
+     "n": 831,
+     "cases": 294
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-09",
+     "n": 132,
+     "cases": 99
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-10",
+     "n": 1092,
+     "cases": 303
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-11",
+     "n": 1156,
+     "cases": 364
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2025-12",
+     "n": 1022,
+     "cases": 326
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-01",
+     "n": 1104,
+     "cases": 355
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-02",
+     "n": 1265,
+     "cases": 473
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-03",
+     "n": 1391,
+     "cases": 447
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-04",
+     "n": 1350,
+     "cases": 392
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-05",
+     "n": 1093,
+     "cases": 242
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-06",
+     "n": 888,
+     "cases": 226
+    },
+    {
+     "area_label": "Södermanland",
+     "period": "2026-07",
+     "n": 367,
+     "cases": 81
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-07",
+     "n": 1163,
+     "cases": 228
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-08",
+     "n": 2566,
+     "cases": 897
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-09",
+     "n": 3364,
+     "cases": 1261
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-10",
+     "n": 3420,
+     "cases": 1050
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-11",
+     "n": 3220,
+     "cases": 844
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2025-12",
+     "n": 2663,
+     "cases": 631
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-01",
+     "n": 2955,
+     "cases": 803
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-02",
+     "n": 3067,
+     "cases": 816
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-03",
+     "n": 3433,
+     "cases": 988
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-04",
+     "n": 3109,
+     "cases": 866
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-05",
+     "n": 2841,
+     "cases": 775
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-06",
+     "n": 2742,
+     "cases": 594
+    },
+    {
+     "area_label": "Östergötland",
+     "period": "2026-07",
+     "n": 1106,
+     "cases": 172
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-07",
+     "n": 716,
+     "cases": 24
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-08",
+     "n": 1763,
+     "cases": 278
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-09",
+     "n": 2473,
+     "cases": 365
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-10",
+     "n": 2557,
+     "cases": 245
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-11",
+     "n": 2354,
+     "cases": 164
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2025-12",
+     "n": 2072,
+     "cases": 108
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-01",
+     "n": 2246,
+     "cases": 222
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-02",
+     "n": 2200,
+     "cases": 276
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-03",
+     "n": 2495,
+     "cases": 311
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-04",
+     "n": 2305,
+     "cases": 152
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-05",
+     "n": 2105,
+     "cases": 142
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-06",
+     "n": 1942,
+     "cases": 108
+    },
+    {
+     "area_label": "Jönköping",
+     "period": "2026-07",
+     "n": 783,
+     "cases": 22
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-07",
+     "n": 705,
+     "cases": 19
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-08",
+     "n": 956,
+     "cases": 133
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-09",
+     "n": 1122,
+     "cases": 195
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-10",
+     "n": 1126,
+     "cases": 148
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-11",
+     "n": 1054,
+     "cases": 105
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2025-12",
+     "n": 1027,
+     "cases": 91
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-01",
+     "n": 1113,
+     "cases": 164
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-02",
+     "n": 1144,
+     "cases": 179
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-03",
+     "n": 1284,
+     "cases": 244
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-04",
+     "n": 1213,
+     "cases": 173
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-05",
+     "n": 1106,
+     "cases": 127
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-06",
+     "n": 959,
+     "cases": 94
+    },
+    {
+     "area_label": "Kronoberg",
+     "period": "2026-07",
+     "n": 619,
+     "cases": 26
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-07",
+     "n": 927,
+     "cases": 166
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-08",
+     "n": 1116,
+     "cases": 246
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-09",
+     "n": 1708,
+     "cases": 487
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-10",
+     "n": 1770,
+     "cases": 465
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-11",
+     "n": 1591,
+     "cases": 310
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2025-12",
+     "n": 1397,
+     "cases": 229
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-01",
+     "n": 1602,
+     "cases": 328
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-02",
+     "n": 1713,
+     "cases": 365
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-03",
+     "n": 1946,
+     "cases": 385
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-04",
+     "n": 1689,
+     "cases": 225
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-05",
+     "n": 1522,
+     "cases": 215
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-06",
+     "n": 1428,
+     "cases": 153
+    },
+    {
+     "area_label": "Kalmar",
+     "period": "2026-07",
+     "n": 938,
+     "cases": 126
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-07",
+     "n": 173,
+     "cases": 5
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-08",
+     "n": 294,
+     "cases": 78
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-09",
+     "n": 445,
+     "cases": 173
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-10",
+     "n": 469,
+     "cases": 127
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-11",
+     "n": 436,
+     "cases": 75
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2025-12",
+     "n": 299,
+     "cases": 43
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-01",
+     "n": 339,
+     "cases": 65
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-02",
+     "n": 367,
+     "cases": 50
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-03",
+     "n": 314,
+     "cases": 44
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-04",
+     "n": 325,
+     "cases": 51
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-05",
+     "n": 360,
+     "cases": 73
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-06",
+     "n": 314,
+     "cases": 37
+    },
+    {
+     "area_label": "Gotland",
+     "period": "2026-07",
+     "n": 161,
+     "cases": 2
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-07",
+     "n": 1035,
+     "cases": 91
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-08",
+     "n": 2001,
+     "cases": 660
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-09",
+     "n": 2766,
+     "cases": 892
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-10",
+     "n": 2801,
+     "cases": 807
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2025-12",
+     "n": 611,
+     "cases": 205
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-01",
+     "n": 725,
+     "cases": 268
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-02",
+     "n": 29,
+     "cases": 1
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-03",
+     "n": 34,
+     "cases": 3
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-04",
+     "n": 973,
+     "cases": 204
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-05",
+     "n": 868,
+     "cases": 219
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-06",
+     "n": 756,
+     "cases": 167
+    },
+    {
+     "area_label": "Blekinge",
+     "period": "2026-07",
+     "n": 83,
+     "cases": 2
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-07",
+     "n": 3479,
+     "cases": 572
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-08",
+     "n": 4700,
+     "cases": 1199
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-09",
+     "n": 7855,
+     "cases": 2622
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-10",
+     "n": 8632,
+     "cases": 2519
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-11",
+     "n": 7662,
+     "cases": 1852
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2025-12",
+     "n": 6347,
+     "cases": 1464
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-01",
+     "n": 6888,
+     "cases": 1710
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-02",
+     "n": 7070,
+     "cases": 1717
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-03",
+     "n": 7879,
+     "cases": 1840
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-04",
+     "n": 7380,
+     "cases": 1598
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-05",
+     "n": 6631,
+     "cases": 1334
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-06",
+     "n": 5865,
+     "cases": 849
+    },
+    {
+     "area_label": "Skåne",
+     "period": "2026-07",
+     "n": 3150,
+     "cases": 384
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-07",
+     "n": 247,
+     "cases": 98
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-08",
+     "n": 371,
+     "cases": 182
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-09",
+     "n": 703,
+     "cases": 376
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-10",
+     "n": 766,
+     "cases": 311
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-11",
+     "n": 756,
+     "cases": 242
+    },
+    {
+     "area_label": "Halland",
+     "period": "2025-12",
+     "n": 697,
+     "cases": 192
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-01",
+     "n": 807,
+     "cases": 214
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-02",
+     "n": 1293,
+     "cases": 346
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-03",
+     "n": 1414,
+     "cases": 407
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-04",
+     "n": 1428,
+     "cases": 299
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-05",
+     "n": 1284,
+     "cases": 250
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-06",
+     "n": 1221,
+     "cases": 203
+    },
+    {
+     "area_label": "Halland",
+     "period": "2026-07",
+     "n": 544,
+     "cases": 65
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-07",
+     "n": 4678,
+     "cases": 617
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-08",
+     "n": 8647,
+     "cases": 2448
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-09",
+     "n": 12734,
+     "cases": 4063
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-10",
+     "n": 12725,
+     "cases": 3394
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-11",
+     "n": 12164,
+     "cases": 2553
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2025-12",
+     "n": 10353,
+     "cases": 1726
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-01",
+     "n": 10645,
+     "cases": 2363
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-02",
+     "n": 11554,
+     "cases": 2629
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-03",
+     "n": 12750,
+     "cases": 3040
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-04",
+     "n": 11966,
+     "cases": 2365
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-05",
+     "n": 11252,
+     "cases": 2165
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-06",
+     "n": 10684,
+     "cases": 1925
+    },
+    {
+     "area_label": "Västra Götaland",
+     "period": "2026-07",
+     "n": 4512,
+     "cases": 729
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-07",
+     "n": 502,
+     "cases": 65
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-08",
+     "n": 1282,
+     "cases": 518
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-09",
+     "n": 2093,
+     "cases": 1079
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-10",
+     "n": 2069,
+     "cases": 957
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-11",
+     "n": 1976,
+     "cases": 799
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2025-12",
+     "n": 1515,
+     "cases": 462
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-01",
+     "n": 1658,
+     "cases": 649
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-02",
+     "n": 1805,
+     "cases": 778
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-03",
+     "n": 2079,
+     "cases": 832
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-04",
+     "n": 1818,
+     "cases": 686
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-05",
+     "n": 1758,
+     "cases": 650
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-06",
+     "n": 1413,
+     "cases": 407
+    },
+    {
+     "area_label": "Värmland",
+     "period": "2026-07",
+     "n": 709,
+     "cases": 123
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-07",
+     "n": 339,
+     "cases": 88
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-08",
+     "n": 569,
+     "cases": 248
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-09",
+     "n": 1062,
+     "cases": 554
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-10",
+     "n": 1075,
+     "cases": 529
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-11",
+     "n": 869,
+     "cases": 382
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2025-12",
+     "n": 810,
+     "cases": 293
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-01",
+     "n": 876,
+     "cases": 357
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-02",
+     "n": 907,
+     "cases": 396
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-03",
+     "n": 1095,
+     "cases": 500
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-04",
+     "n": 996,
+     "cases": 452
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-05",
+     "n": 1063,
+     "cases": 454
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-06",
+     "n": 894,
+     "cases": 302
+    },
+    {
+     "area_label": "Örebro",
+     "period": "2026-07",
+     "n": 471,
+     "cases": 111
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-07",
+     "n": 1882,
+     "cases": 49
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-08",
+     "n": 2891,
+     "cases": 298
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-09",
+     "n": 3529,
+     "cases": 523
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-10",
+     "n": 3665,
+     "cases": 425
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-11",
+     "n": 3247,
+     "cases": 300
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2025-12",
+     "n": 2943,
+     "cases": 264
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-01",
+     "n": 3119,
+     "cases": 347
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-02",
+     "n": 3179,
+     "cases": 389
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-03",
+     "n": 3647,
+     "cases": 477
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-04",
+     "n": 3392,
+     "cases": 357
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-05",
+     "n": 3155,
+     "cases": 287
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-06",
+     "n": 3068,
+     "cases": 199
+    },
+    {
+     "area_label": "Västmanland",
+     "period": "2026-07",
+     "n": 1678,
+     "cases": 27
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-07",
+     "n": 1004,
+     "cases": 214
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-08",
+     "n": 1438,
+     "cases": 479
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-09",
+     "n": 1925,
+     "cases": 774
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-10",
+     "n": 1453,
+     "cases": 434
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-11",
+     "n": 1244,
+     "cases": 274
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2025-12",
+     "n": 1157,
+     "cases": 266
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-01",
+     "n": 1336,
+     "cases": 300
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-02",
+     "n": 1485,
+     "cases": 388
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-03",
+     "n": 1813,
+     "cases": 459
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-04",
+     "n": 1627,
+     "cases": 371
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-05",
+     "n": 1525,
+     "cases": 306
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-06",
+     "n": 1440,
+     "cases": 195
+    },
+    {
+     "area_label": "Dalarna",
+     "period": "2026-07",
+     "n": 857,
+     "cases": 94
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-07",
+     "n": 175,
+     "cases": 64
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-08",
+     "n": 244,
+     "cases": 87
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-09",
+     "n": 426,
+     "cases": 166
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-10",
+     "n": 433,
+     "cases": 122
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-11",
+     "n": 385,
+     "cases": 128
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2025-12",
+     "n": 284,
+     "cases": 76
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-01",
+     "n": 322,
+     "cases": 109
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-02",
+     "n": 323,
+     "cases": 100
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-03",
+     "n": 360,
+     "cases": 131
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-04",
+     "n": 361,
+     "cases": 103
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-05",
+     "n": 392,
+     "cases": 105
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-06",
+     "n": 329,
+     "cases": 49
+    },
+    {
+     "area_label": "Gävleborg",
+     "period": "2026-07",
+     "n": 159,
+     "cases": 28
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-07",
+     "n": 460,
+     "cases": 24
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-08",
+     "n": 607,
+     "cases": 150
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-09",
+     "n": 1163,
+     "cases": 433
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-10",
+     "n": 1234,
+     "cases": 309
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-11",
+     "n": 1178,
+     "cases": 237
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2025-12",
+     "n": 1056,
+     "cases": 150
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-01",
+     "n": 975,
+     "cases": 171
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-02",
+     "n": 1095,
+     "cases": 301
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-03",
+     "n": 1219,
+     "cases": 270
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-04",
+     "n": 1161,
+     "cases": 241
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-05",
+     "n": 1207,
+     "cases": 236
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-06",
+     "n": 817,
+     "cases": 76
+    },
+    {
+     "area_label": "Västernorrland",
+     "period": "2026-07",
+     "n": 404,
+     "cases": 17
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-07",
+     "n": 348,
+     "cases": 140
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-08",
+     "n": 661,
+     "cases": 331
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-09",
+     "n": 867,
+     "cases": 465
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-10",
+     "n": 790,
+     "cases": 352
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-11",
+     "n": 668,
+     "cases": 279
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2025-12",
+     "n": 533,
+     "cases": 158
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-01",
+     "n": 875,
+     "cases": 321
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-02",
+     "n": 988,
+     "cases": 350
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-03",
+     "n": 1003,
+     "cases": 376
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-04",
+     "n": 898,
+     "cases": 294
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-05",
+     "n": 870,
+     "cases": 278
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-06",
+     "n": 809,
+     "cases": 266
+    },
+    {
+     "area_label": "Jämtland Härjedalen",
+     "period": "2026-07",
+     "n": 450,
+     "cases": 149
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-07",
+     "n": 164,
+     "cases": 132
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-08",
+     "n": 543,
+     "cases": 427
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-09",
+     "n": 863,
+     "cases": 648
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-10",
+     "n": 911,
+     "cases": 487
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-11",
+     "n": 838,
+     "cases": 492
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2025-12",
+     "n": 331,
+     "cases": 269
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-01",
+     "n": 667,
+     "cases": 349
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-02",
+     "n": 701,
+     "cases": 291
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-03",
+     "n": 1387,
+     "cases": 502
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-04",
+     "n": 530,
+     "cases": 155
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-05",
+     "n": 623,
+     "cases": 197
+    },
+    {
+     "area_label": "Västerbotten",
+     "period": "2026-06",
+     "n": 776,
+     "cases": 296
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-07",
+     "n": 125,
+     "cases": 59
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-08",
+     "n": 492,
+     "cases": 277
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-09",
+     "n": 620,
+     "cases": 347
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-10",
+     "n": 683,
+     "cases": 330
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-11",
+     "n": 719,
+     "cases": 297
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2025-12",
+     "n": 587,
+     "cases": 209
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-01",
+     "n": 756,
+     "cases": 354
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-02",
+     "n": 727,
+     "cases": 333
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-03",
+     "n": 767,
+     "cases": 312
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-04",
+     "n": 921,
+     "cases": 389
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-05",
+     "n": 799,
+     "cases": 315
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-06",
+     "n": 719,
+     "cases": 190
+    },
+    {
+     "area_label": "Norrbotten",
+     "period": "2026-07",
+     "n": 194,
+     "cases": 40
+    }
+   ]
+  },
+  "period_count_test": {
+   "source": 13,
+   "spec": 13,
+   "passed": true
+  },
+  "workbook": {
+   "title": "Väntetider till specialiserad vård, Status: Genomförd",
+   "footer": "Socialstyrelsens statistikdatabas 2026-09-17",
+   "data_rows": 924,
+   "columns": 69
+  },
+  "breaks": [
+   {
+    "index": 0,
+    "areas": [
+     "Södermanland"
+    ],
+    "first_period": "2025-09",
+    "event": "new record system",
+    "source": "Socialstyrelsen e-mail of 5 November 2026"
+   },
+   {
+    "index": 1,
+    "areas": [
+     "Dalarna"
+    ],
+    "first_period": "2025-10",
+    "event": "new record system",
+    "source": "Socialstyrelsen e-mail of 5 November 2026"
+   },
+   {
+    "index": 2,
+    "areas": [
+     "Blekinge"
+    ],
+    "first_period": "2025-11",
+    "event": "new record system",
+    "source": "Socialstyrelsen e-mail of 5 November 2026"
+   }
+  ],
+  "documents": [
+   {
+    "path": "docs/statistik-register-vantetidsdatabasen-metadata.xlsx",
+    "name": "statistik-register-vantetidsdatabasen-metadata.xlsx",
+    "description": "The variables, definitions and code lists of the register Väntetidsdatabasen (Socialstyrelsen)",
+    "licence": "Not stated by the publisher",
+    "url": "",
+    "sha256": "7fa79c061696ad035331d6ca75fdd85a2567cff51c08140b5000b40cc4a200c9",
+    "redistribute": false
+   }
+  ]
+ },
+ "stop": [],
+ "flags": [
+  {
+   "outcome": "fv",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-09",
+   "rule": "national_share",
+   "ratio": 0.3135209227557992,
+   "direction": "low",
+   "at_break": true
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-09",
+   "rule": "national_share",
+   "ratio": 0.1080742654519753,
+   "direction": "low",
+   "at_break": true
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-07",
+   "rule": "national_share",
+   "ratio": 2.467394897661729,
+   "direction": "high",
+   "at_break": false
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-08",
+   "rule": "national_share",
+   "ratio": 3.011073985021754,
+   "direction": "high",
+   "at_break": false
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-09",
+   "rule": "national_share",
+   "ratio": 2.9704306135578515,
+   "direction": "high",
+   "at_break": false
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-10",
+   "rule": "national_share",
+   "ratio": 2.8617374764806645,
+   "direction": "high",
+   "at_break": false
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-02",
+   "rule": "national_share",
+   "ratio": 0.034469563045667555,
+   "direction": "low",
+   "at_break": false
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-03",
+   "rule": "national_share",
+   "ratio": 0.03544912477189,
+   "direction": "low",
+   "at_break": false
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-07",
+   "rule": "national_share",
+   "ratio": 0.2079932668406313,
+   "direction": "low",
+   "at_break": false
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-07",
+   "rule": "national_share",
+   "ratio": 0.46527074164904675,
+   "direction": "low",
+   "at_break": false
+  },
+  {
+   "outcome": "tr",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2025-07",
+   "rule": "national_share",
+   "ratio": 0.372637331849504,
+   "direction": "low",
+   "at_break": false
+  }
+ ],
+ "series": [
+  {
+   "outcome": "fv",
+   "period": "2025-07",
+   "published_n": 150710,
+   "published_cases": 18881,
+   "analysed_n": 150710,
+   "analysed_cases": 18881
+  },
+  {
+   "outcome": "fv",
+   "period": "2025-08",
+   "published_n": 184552,
+   "published_cases": 37282,
+   "analysed_n": 184552,
+   "analysed_cases": 37282
+  },
+  {
+   "outcome": "fv",
+   "period": "2025-09",
+   "published_n": 234289,
+   "published_cases": 55137,
+   "analysed_n": 234289,
+   "analysed_cases": 55137
+  },
+  {
+   "outcome": "fv",
+   "period": "2025-10",
+   "published_n": 237812,
+   "published_cases": 47518,
+   "analysed_n": 237812,
+   "analysed_cases": 47518
+  },
+  {
+   "outcome": "fv",
+   "period": "2025-11",
+   "published_n": 216794,
+   "published_cases": 35750,
+   "analysed_n": 216794,
+   "analysed_cases": 35750
+  },
+  {
+   "outcome": "fv",
+   "period": "2025-12",
+   "published_n": 196408,
+   "published_cases": 27895,
+   "analysed_n": 196408,
+   "analysed_cases": 27895
+  },
+  {
+   "outcome": "fv",
+   "period": "2026-01",
+   "published_n": 208405,
+   "published_cases": 35217,
+   "analysed_n": 208405,
+   "analysed_cases": 35217
+  },
+  {
+   "outcome": "fv",
+   "period": "2026-02",
+   "published_n": 216387,
+   "published_cases": 39140,
+   "analysed_n": 216387,
+   "analysed_cases": 39140
+  },
+  {
+   "outcome": "fv",
+   "period": "2026-03",
+   "published_n": 240129,
+   "published_cases": 39885,
+   "analysed_n": 240129,
+   "analysed_cases": 39885
+  },
+  {
+   "outcome": "fv",
+   "period": "2026-04",
+   "published_n": 216877,
+   "published_cases": 30350,
+   "analysed_n": 216877,
+   "analysed_cases": 30350
+  },
+  {
+   "outcome": "fv",
+   "period": "2026-05",
+   "published_n": 207432,
+   "published_cases": 29087,
+   "analysed_n": 207432,
+   "analysed_cases": 29087
+  },
+  {
+   "outcome": "fv",
+   "period": "2026-06",
+   "published_n": 214744,
+   "published_cases": 27797,
+   "analysed_n": 214744,
+   "analysed_cases": 27797
+  },
+  {
+   "outcome": "fv",
+   "period": "2026-07",
+   "published_n": 140580,
+   "published_cases": 15252,
+   "analysed_n": 140580,
+   "analysed_cases": 15252
+  },
+  {
+   "outcome": "tr",
+   "period": "2025-07",
+   "published_n": 38415,
+   "published_cases": 3085,
+   "analysed_n": 38137,
+   "analysed_cases": 3033
+  },
+  {
+   "outcome": "tr",
+   "period": "2025-08",
+   "published_n": 60859,
+   "published_cases": 10476,
+   "analysed_n": 60461,
+   "analysed_cases": 10342
+  },
+  {
+   "outcome": "tr",
+   "period": "2025-09",
+   "published_n": 85277,
+   "published_cases": 17412,
+   "analysed_n": 85171,
+   "analysed_cases": 17349
+  },
+  {
+   "outcome": "tr",
+   "period": "2025-10",
+   "published_n": 89636,
+   "published_cases": 14939,
+   "analysed_n": 89510,
+   "analysed_cases": 14900
+  },
+  {
+   "outcome": "tr",
+   "period": "2025-11",
+   "published_n": 80712,
+   "published_cases": 10823,
+   "analysed_n": 80645,
+   "analysed_cases": 10783
+  },
+  {
+   "outcome": "tr",
+   "period": "2025-12",
+   "published_n": 69763,
+   "published_cases": 7989,
+   "analysed_n": 69623,
+   "analysed_cases": 7952
+  },
+  {
+   "outcome": "tr",
+   "period": "2026-01",
+   "published_n": 72084,
+   "published_cases": 10384,
+   "analysed_n": 71687,
+   "analysed_cases": 10241
+  },
+  {
+   "outcome": "tr",
+   "period": "2026-02",
+   "published_n": 77048,
+   "published_cases": 11149,
+   "analysed_n": 76680,
+   "analysed_cases": 11032
+  },
+  {
+   "outcome": "tr",
+   "period": "2026-03",
+   "published_n": 87836,
+   "published_cases": 12674,
+   "analysed_n": 87369,
+   "analysed_cases": 12570
+  },
+  {
+   "outcome": "tr",
+   "period": "2026-04",
+   "published_n": 80450,
+   "published_cases": 10154,
+   "analysed_n": 80234,
+   "analysed_cases": 10073
+  },
+  {
+   "outcome": "tr",
+   "period": "2026-05",
+   "published_n": 76187,
+   "published_cases": 9314,
+   "analysed_n": 76104,
+   "analysed_cases": 9279
+  },
+  {
+   "outcome": "tr",
+   "period": "2026-06",
+   "published_n": 72373,
+   "published_cases": 7135,
+   "analysed_n": 72373,
+   "analysed_cases": 7135
+  },
+  {
+   "outcome": "tr",
+   "period": "2026-07",
+   "published_n": 36545,
+   "published_cases": 2451,
+   "analysed_n": 36132,
+   "analysed_cases": 2402
+  }
+ ],
+ "pattern": [
+  {
+   "outcome": "fv",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-11",
+   "n_masked": 0,
+   "n_unreported": 12,
+   "area_total": "--",
+   "area_cases": "--",
+   "reported_strata_total": 0,
+   "masked_n": "",
+   "masked_cases": "",
+   "classification": "area-wide non-reporting"
+  },
+  {
+   "outcome": "fv",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-12",
+   "n_masked": 0,
+   "n_unreported": 12,
+   "area_total": "--",
+   "area_cases": "--",
+   "reported_strata_total": 0,
+   "masked_n": "",
+   "masked_cases": "",
+   "classification": "area-wide non-reporting"
+  },
+  {
+   "outcome": "fv",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-07",
+   "n_masked": 0,
+   "n_unreported": 12,
+   "area_total": "--",
+   "area_cases": "--",
+   "reported_strata_total": 0,
+   "masked_n": "",
+   "masked_cases": "",
+   "classification": "area-wide non-reporting"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-07",
+   "n_masked": 6,
+   "n_unreported": 0,
+   "area_total": 384,
+   "area_cases": 93,
+   "reported_strata_total": 289,
+   "masked_n": 95,
+   "masked_cases": 7,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-08",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 831,
+   "area_cases": 294,
+   "reported_strata_total": 721,
+   "masked_n": 110,
+   "masked_cases": 18,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-09",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 132,
+   "area_cases": 99,
+   "reported_strata_total": 122,
+   "masked_n": 10,
+   "masked_cases": 5,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2026-02",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 1265,
+   "area_cases": 473,
+   "reported_strata_total": 1155,
+   "masked_n": 110,
+   "masked_cases": 38,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2026-07",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 367,
+   "area_cases": 81,
+   "reported_strata_total": 313,
+   "masked_n": 54,
+   "masked_cases": 5,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2025-07",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 173,
+   "area_cases": 5,
+   "reported_strata_total": 126,
+   "masked_n": 47,
+   "masked_cases": 3,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2025-08",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 294,
+   "area_cases": 78,
+   "reported_strata_total": 250,
+   "masked_n": 44,
+   "masked_cases": 12,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2025-10",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 469,
+   "area_cases": 127,
+   "reported_strata_total": 422,
+   "masked_n": 47,
+   "masked_cases": 10,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2025-12",
+   "n_masked": 6,
+   "n_unreported": 0,
+   "area_total": 299,
+   "area_cases": 43,
+   "reported_strata_total": 229,
+   "masked_n": 70,
+   "masked_cases": 9,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2026-01",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 339,
+   "area_cases": 65,
+   "reported_strata_total": 297,
+   "masked_n": 42,
+   "masked_cases": 6,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2026-03",
+   "n_masked": 8,
+   "n_unreported": 0,
+   "area_total": 314,
+   "area_cases": 44,
+   "reported_strata_total": 95,
+   "masked_n": 219,
+   "masked_cases": 38,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2026-04",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 325,
+   "area_cases": 51,
+   "reported_strata_total": 292,
+   "masked_n": 33,
+   "masked_cases": 4,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2026-07",
+   "n_masked": 8,
+   "n_unreported": 0,
+   "area_total": 161,
+   "area_cases": 2,
+   "reported_strata_total": 58,
+   "masked_n": 103,
+   "masked_cases": 2,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-11",
+   "n_masked": 0,
+   "n_unreported": 12,
+   "area_total": "--",
+   "area_cases": "--",
+   "reported_strata_total": 0,
+   "masked_n": "",
+   "masked_cases": "",
+   "classification": "area-wide non-reporting"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-01",
+   "n_masked": 6,
+   "n_unreported": 0,
+   "area_total": 725,
+   "area_cases": 268,
+   "reported_strata_total": 501,
+   "masked_n": 224,
+   "masked_cases": 85,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-02",
+   "n_masked": 5,
+   "n_unreported": 0,
+   "area_total": 29,
+   "area_cases": 1,
+   "reported_strata_total": 11,
+   "masked_n": 18,
+   "masked_cases": 0,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-03",
+   "n_masked": 9,
+   "n_unreported": 0,
+   "area_total": 34,
+   "area_cases": 3,
+   "reported_strata_total": 7,
+   "masked_n": 27,
+   "masked_cases": 3,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-07",
+   "n_masked": 8,
+   "n_unreported": 0,
+   "area_total": 83,
+   "area_cases": 2,
+   "reported_strata_total": 32,
+   "masked_n": 51,
+   "masked_cases": 0,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2025-07",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 247,
+   "area_cases": 98,
+   "reported_strata_total": 216,
+   "masked_n": 31,
+   "masked_cases": 5,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2025-08",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 371,
+   "area_cases": 182,
+   "reported_strata_total": 312,
+   "masked_n": 59,
+   "masked_cases": 20,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 18,
+   "area_label": "Örebro",
+   "period": "2025-07",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 339,
+   "area_cases": 88,
+   "reported_strata_total": 304,
+   "masked_n": 35,
+   "masked_cases": 4,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 18,
+   "area_label": "Örebro",
+   "period": "2025-08",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 569,
+   "area_cases": 248,
+   "reported_strata_total": 485,
+   "masked_n": 84,
+   "masked_cases": 40,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 18,
+   "area_label": "Örebro",
+   "period": "2026-04",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 996,
+   "area_cases": 452,
+   "reported_strata_total": 857,
+   "masked_n": 139,
+   "masked_cases": 64,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 18,
+   "area_label": "Örebro",
+   "period": "2026-07",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 471,
+   "area_cases": 111,
+   "reported_strata_total": 432,
+   "masked_n": 39,
+   "masked_cases": 14,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2025-07",
+   "n_masked": 6,
+   "n_unreported": 0,
+   "area_total": 175,
+   "area_cases": 64,
+   "reported_strata_total": 145,
+   "masked_n": 30,
+   "masked_cases": 5,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2025-08",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 244,
+   "area_cases": 87,
+   "reported_strata_total": 218,
+   "masked_n": 26,
+   "masked_cases": 7,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2025-09",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 426,
+   "area_cases": 166,
+   "reported_strata_total": 391,
+   "masked_n": 35,
+   "masked_cases": 14,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2025-10",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 433,
+   "area_cases": 122,
+   "reported_strata_total": 403,
+   "masked_n": 30,
+   "masked_cases": 10,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2025-11",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 385,
+   "area_cases": 128,
+   "reported_strata_total": 358,
+   "masked_n": 27,
+   "masked_cases": 13,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2025-12",
+   "n_masked": 6,
+   "n_unreported": 0,
+   "area_total": 284,
+   "area_cases": 76,
+   "reported_strata_total": 239,
+   "masked_n": 45,
+   "masked_cases": 16,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2026-01",
+   "n_masked": 5,
+   "n_unreported": 0,
+   "area_total": 322,
+   "area_cases": 109,
+   "reported_strata_total": 237,
+   "masked_n": 85,
+   "masked_cases": 30,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2026-02",
+   "n_masked": 7,
+   "n_unreported": 0,
+   "area_total": 323,
+   "area_cases": 100,
+   "reported_strata_total": 132,
+   "masked_n": 191,
+   "masked_cases": 60,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2026-03",
+   "n_masked": 6,
+   "n_unreported": 0,
+   "area_total": 360,
+   "area_cases": 131,
+   "reported_strata_total": 212,
+   "masked_n": 148,
+   "masked_cases": 42,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2026-04",
+   "n_masked": 2,
+   "n_unreported": 0,
+   "area_total": 361,
+   "area_cases": 103,
+   "reported_strata_total": 343,
+   "masked_n": 18,
+   "masked_cases": 1,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2026-05",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 392,
+   "area_cases": 105,
+   "reported_strata_total": 363,
+   "masked_n": 29,
+   "masked_cases": 9,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2026-07",
+   "n_masked": 10,
+   "n_unreported": 0,
+   "area_total": 159,
+   "area_cases": 28,
+   "reported_strata_total": 0,
+   "masked_n": 159,
+   "masked_cases": 28,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-07",
+   "n_masked": 5,
+   "n_unreported": 0,
+   "area_total": 164,
+   "area_cases": 132,
+   "reported_strata_total": 136,
+   "masked_n": 28,
+   "masked_cases": 26,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-08",
+   "n_masked": 2,
+   "n_unreported": 0,
+   "area_total": 543,
+   "area_cases": 427,
+   "reported_strata_total": 536,
+   "masked_n": 7,
+   "masked_cases": 6,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-09",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 863,
+   "area_cases": 648,
+   "reported_strata_total": 802,
+   "masked_n": 61,
+   "masked_cases": 44,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-10",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 911,
+   "area_cases": 487,
+   "reported_strata_total": 862,
+   "masked_n": 49,
+   "masked_cases": 19,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-11",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 838,
+   "area_cases": 492,
+   "reported_strata_total": 798,
+   "masked_n": 40,
+   "masked_cases": 27,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-12",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 331,
+   "area_cases": 269,
+   "reported_strata_total": 306,
+   "masked_n": 25,
+   "masked_cases": 12,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-01",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 667,
+   "area_cases": 349,
+   "reported_strata_total": 621,
+   "masked_n": 46,
+   "masked_cases": 22,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-02",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 701,
+   "area_cases": 291,
+   "reported_strata_total": 652,
+   "masked_n": 49,
+   "masked_cases": 19,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-04",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 530,
+   "area_cases": 155,
+   "reported_strata_total": 504,
+   "masked_n": 26,
+   "masked_cases": 12,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-05",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 623,
+   "area_cases": 197,
+   "reported_strata_total": 569,
+   "masked_n": 54,
+   "masked_cases": 26,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-07",
+   "n_masked": 0,
+   "n_unreported": 12,
+   "area_total": "--",
+   "area_cases": "--",
+   "reported_strata_total": 0,
+   "masked_n": "",
+   "masked_cases": "",
+   "classification": "area-wide non-reporting"
+  },
+  {
+   "outcome": "tr",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2025-07",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 125,
+   "area_cases": 59,
+   "reported_strata_total": 113,
+   "masked_n": 12,
+   "masked_cases": 2,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2025-08",
+   "n_masked": 4,
+   "n_unreported": 0,
+   "area_total": 492,
+   "area_cases": 277,
+   "reported_strata_total": 424,
+   "masked_n": 68,
+   "masked_cases": 31,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2026-03",
+   "n_masked": 2,
+   "n_unreported": 0,
+   "area_total": 767,
+   "area_cases": 312,
+   "reported_strata_total": 694,
+   "masked_n": 73,
+   "masked_cases": 21,
+   "classification": "masking within the area-period"
+  },
+  {
+   "outcome": "tr",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2026-07",
+   "n_masked": 2,
+   "n_unreported": 0,
+   "area_total": 194,
+   "area_cases": 40,
+   "reported_strata_total": 187,
+   "masked_n": 7,
+   "masked_cases": 0,
+   "classification": "masking within the area-period"
+  }
+ ],
+ "share_flags": [
+  {
+   "outcome": "fv",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-07",
+   "share": 0.15040834845735027,
+   "national": 0.12528033972530025,
+   "diff": 0.02512800873205001,
+   "median_diff": 0.0835740010572188,
+   "dev_pp": -5.844599232516878,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-08",
+   "share": 0.19428107888866356,
+   "national": 0.20201352464346092,
+   "diff": -0.007732445754797368,
+   "median_diff": 0.0835740010572188,
+   "dev_pp": -9.130644681201616,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 5,
+   "area_label": "Östergötland",
+   "period": "2025-09",
+   "share": 0.3561741613133476,
+   "national": 0.23533755319285157,
+   "diff": 0.12083660812049604,
+   "median_diff": 0.060546033822800105,
+   "dev_pp": 6.029057429769594,
+   "direction": "high"
+  },
+  {
+   "outcome": "fv",
+   "area": 8,
+   "area_label": "Kalmar",
+   "period": "2025-07",
+   "share": 0.17457976997935712,
+   "national": 0.12528033972530025,
+   "diff": 0.049299430254056864,
+   "median_diff": -0.0016178208560103935,
+   "dev_pp": 5.091725111006726,
+   "direction": "high"
+  },
+  {
+   "outcome": "fv",
+   "area": 8,
+   "area_label": "Kalmar",
+   "period": "2025-11",
+   "share": 0.10727086533538147,
+   "national": 0.16490308772383,
+   "diff": -0.057632222388448534,
+   "median_diff": -0.0016178208560103935,
+   "dev_pp": -5.601440153243814,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 8,
+   "area_label": "Kalmar",
+   "period": "2026-07",
+   "share": 0.1653881558760356,
+   "national": 0.10849338454972257,
+   "diff": 0.056894771326313015,
+   "median_diff": -0.0016178208560103935,
+   "dev_pp": 5.851259218232341,
+   "direction": "high"
+  },
+  {
+   "outcome": "fv",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2025-10",
+   "share": 0.10978835978835978,
+   "national": 0.19981329789918087,
+   "diff": -0.09002493811082109,
+   "median_diff": -0.02771362841658659,
+   "dev_pp": -6.23113096942345,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-08",
+   "share": 0.36591109802767147,
+   "national": 0.20201352464346092,
+   "diff": 0.16389757338421054,
+   "median_diff": 0.09028307828461288,
+   "dev_pp": 7.361449509959766,
+   "direction": "high"
+  },
+  {
+   "outcome": "fv",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-01",
+   "share": 0.19038929440389293,
+   "national": 0.16898346968642786,
+   "diff": 0.021405824717465077,
+   "median_diff": 0.09028307828461288,
+   "dev_pp": -6.88772535671478,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 17,
+   "area_label": "Värmland",
+   "period": "2025-12",
+   "share": 0.22551583841906422,
+   "national": 0.14202578306382632,
+   "diff": 0.0834900553552379,
+   "median_diff": 0.15102047915515088,
+   "dev_pp": -6.753042379991298,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2025-07",
+   "share": 0.15839080459770116,
+   "national": 0.12528033972530025,
+   "diff": 0.03311046487240091,
+   "median_diff": 0.14980278404334357,
+   "dev_pp": -11.669231917094267,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2025-08",
+   "share": 0.23632192022590892,
+   "national": 0.20201352464346092,
+   "diff": 0.034308395582448,
+   "median_diff": 0.14980278404334357,
+   "dev_pp": -11.549438846089558,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2025-09",
+   "share": 0.2745241581259151,
+   "national": 0.23533755319285157,
+   "diff": 0.0391866049330635,
+   "median_diff": 0.14980278404334357,
+   "dev_pp": -11.061617911028007,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2025-10",
+   "share": 0.20307328605200944,
+   "national": 0.19981329789918087,
+   "diff": 0.0032599881528285746,
+   "median_diff": 0.14980278404334357,
+   "dev_pp": -14.6542795890515,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2025-11",
+   "share": 0.2412551440329218,
+   "national": 0.16490308772383,
+   "diff": 0.07635205630909181,
+   "median_diff": 0.14980278404334357,
+   "dev_pp": -7.345072773425176,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2025-11",
+   "share": 0.3776784050680082,
+   "national": 0.16490308772383,
+   "diff": 0.2127753173441782,
+   "median_diff": 0.15038589367936991,
+   "dev_pp": 6.2389423664808294,
+   "direction": "high"
+  },
+  {
+   "outcome": "fv",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2026-04",
+   "share": 0.233587786259542,
+   "national": 0.1399410725895323,
+   "diff": 0.09364671367000968,
+   "median_diff": 0.15038589367936991,
+   "dev_pp": -5.673918000936023,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2026-06",
+   "share": 0.20796139927623644,
+   "national": 0.12944249897552434,
+   "diff": 0.0785189003007121,
+   "median_diff": 0.15038589367936991,
+   "dev_pp": -7.1866993378657815,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2026-07",
+   "share": 0.19871142760257715,
+   "national": 0.10849338454972257,
+   "diff": 0.09021804305285458,
+   "median_diff": 0.15038589367936991,
+   "dev_pp": -6.016785062651533,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 23,
+   "area_label": "Jämtland Härjedalen",
+   "period": "2025-07",
+   "share": 0.16942604856512142,
+   "national": 0.12528033972530025,
+   "diff": 0.04414570883982116,
+   "median_diff": 0.11187501378913081,
+   "dev_pp": -6.772930494930965,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-07",
+   "share": 0.2224313135114791,
+   "national": 0.12528033972530025,
+   "diff": 0.09715097378617885,
+   "median_diff": 0.2530926099446331,
+   "dev_pp": -15.594163615845428,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-09",
+   "share": 0.5402866242038217,
+   "national": 0.23533755319285157,
+   "diff": 0.30494907101097013,
+   "median_diff": 0.2530926099446331,
+   "dev_pp": 5.185646106633701,
+   "direction": "high"
+  },
+  {
+   "outcome": "fv",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2025-07",
+   "share": 0.22354104846686448,
+   "national": 0.12528033972530025,
+   "diff": 0.09826070874156423,
+   "median_diff": 0.18282471041128756,
+   "dev_pp": -8.456400166972333,
+   "direction": "low"
+  },
+  {
+   "outcome": "fv",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2026-07",
+   "share": 0.2365815528921313,
+   "national": 0.10849338454972257,
+   "diff": 0.12808816834240874,
+   "median_diff": 0.18282471041128756,
+   "dev_pp": -5.473654206887882,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 1,
+   "area_label": "Stockholm",
+   "period": "2025-09",
+   "share": 0.03639253079062376,
+   "national": 0.20418166680347574,
+   "diff": -0.16778913601285197,
+   "median_diff": -0.11292933915056705,
+   "dev_pp": -5.485979686228493,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 1,
+   "area_label": "Stockholm",
+   "period": "2026-07",
+   "share": 0.009115281501340482,
+   "national": 0.06706799835818854,
+   "diff": -0.05795271685684805,
+   "median_diff": -0.11292933915056705,
+   "dev_pp": 5.497662229371899,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-09",
+   "share": 0.75,
+   "national": 0.20418166680347574,
+   "diff": 0.5458183331965243,
+   "median_diff": 0.1770599112410296,
+   "dev_pp": 36.87584219554947,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2025-10",
+   "share": 0.2774725274725275,
+   "national": 0.16666294792270964,
+   "diff": 0.11080957954981785,
+   "median_diff": 0.1770599112410296,
+   "dev_pp": -6.625033169121175,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2026-02",
+   "share": 0.3739130434782609,
+   "national": 0.14470200394559235,
+   "diff": 0.22921103953266853,
+   "median_diff": 0.1770599112410296,
+   "dev_pp": 5.215112829163893,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "period": "2026-05",
+   "share": 0.22140896614821592,
+   "national": 0.12225182773964062,
+   "diff": 0.0991571384085753,
+   "median_diff": 0.1770599112410296,
+   "dev_pp": -7.7902772832454295,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 7,
+   "area_label": "Kronoberg",
+   "period": "2026-03",
+   "share": 0.19003115264797507,
+   "national": 0.14429163440958148,
+   "diff": 0.04573951823839359,
+   "median_diff": -0.02506476734041794,
+   "dev_pp": 7.080428557881152,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 8,
+   "area_label": "Kalmar",
+   "period": "2026-04",
+   "share": 0.13321492007104796,
+   "national": 0.12621504039776257,
+   "diff": 0.006999879673285386,
+   "median_diff": 0.060689910875929814,
+   "dev_pp": -5.369003120264443,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 8,
+   "area_label": "Kalmar",
+   "period": "2026-06",
+   "share": 0.10714285714285714,
+   "national": 0.09858648943666837,
+   "diff": 0.00855636770618877,
+   "median_diff": 0.060689910875929814,
+   "dev_pp": -5.213354316974105,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2025-07",
+   "share": 0.028901734104046242,
+   "national": 0.08030717167773005,
+   "diff": -0.05140543757368381,
+   "median_diff": 0.03070803652531434,
+   "dev_pp": -8.211347409899815,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2025-09",
+   "share": 0.3887640449438202,
+   "national": 0.20418166680347574,
+   "diff": 0.18458237814034448,
+   "median_diff": 0.03070803652531434,
+   "dev_pp": 15.387434161503014,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2025-10",
+   "share": 0.27078891257995735,
+   "national": 0.16666294792270964,
+   "diff": 0.10412596465724772,
+   "median_diff": 0.03070803652531434,
+   "dev_pp": 7.341792813193337,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 9,
+   "area_label": "Gotland",
+   "period": "2026-07",
+   "share": 0.012422360248447204,
+   "national": 0.06706799835818854,
+   "diff": -0.05464563810974134,
+   "median_diff": 0.03070803652531434,
+   "dev_pp": -8.535367463505567,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-07",
+   "share": 0.08792270531400966,
+   "national": 0.08030717167773005,
+   "diff": 0.007615533636279606,
+   "median_diff": 0.11987706020602516,
+   "dev_pp": -11.226152656974556,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2025-12",
+   "share": 0.3355155482815057,
+   "national": 0.11451629087051876,
+   "diff": 0.22099925741098694,
+   "median_diff": 0.11987706020602516,
+   "dev_pp": 10.112219720496178,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-01",
+   "share": 0.3696551724137931,
+   "national": 0.14405415903667942,
+   "diff": 0.22560101337711366,
+   "median_diff": 0.11987706020602516,
+   "dev_pp": 10.57239531710885,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "period": "2026-07",
+   "share": 0.024096385542168676,
+   "national": 0.06706799835818854,
+   "diff": -0.04297161281601986,
+   "median_diff": 0.11987706020602516,
+   "dev_pp": -16.284867302204503,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2025-07",
+   "share": 0.3967611336032389,
+   "national": 0.08030717167773005,
+   "diff": 0.31645396192550884,
+   "median_diff": 0.14354429204020636,
+   "dev_pp": 17.290966988530247,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2025-08",
+   "share": 0.49056603773584906,
+   "national": 0.17213559210634416,
+   "diff": 0.3184304456295049,
+   "median_diff": 0.14354429204020636,
+   "dev_pp": 17.488615358929856,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2025-09",
+   "share": 0.534850640113798,
+   "national": 0.20418166680347574,
+   "diff": 0.3306689733103223,
+   "median_diff": 0.14354429204020636,
+   "dev_pp": 18.712468127011594,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2025-10",
+   "share": 0.40600522193211486,
+   "national": 0.16666294792270964,
+   "diff": 0.23934227400940522,
+   "median_diff": 0.14354429204020636,
+   "dev_pp": 9.579798196919887,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2026-04",
+   "share": 0.20938375350140057,
+   "national": 0.12621504039776257,
+   "diff": 0.08316871310363799,
+   "median_diff": 0.14354429204020636,
+   "dev_pp": -6.037557893656836,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2026-05",
+   "share": 0.19470404984423675,
+   "national": 0.12225182773964062,
+   "diff": 0.07245222210459613,
+   "median_diff": 0.14354429204020636,
+   "dev_pp": -7.109206993561022,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2026-06",
+   "share": 0.16625716625716624,
+   "national": 0.09858648943666837,
+   "diff": 0.06767067682049788,
+   "median_diff": 0.14354429204020636,
+   "dev_pp": -7.587361521970848,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 13,
+   "area_label": "Halland",
+   "period": "2026-07",
+   "share": 0.11948529411764706,
+   "national": 0.06706799835818854,
+   "diff": 0.052417295759458526,
+   "median_diff": 0.14354429204020636,
+   "dev_pp": -9.112699628074783,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 17,
+   "area_label": "Värmland",
+   "period": "2025-07",
+   "share": 0.1294820717131474,
+   "national": 0.08030717167773005,
+   "diff": 0.04917490003541736,
+   "median_diff": 0.24748651128197485,
+   "dev_pp": -19.83116112465575,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 17,
+   "area_label": "Värmland",
+   "period": "2025-09",
+   "share": 0.515527950310559,
+   "national": 0.20418166680347574,
+   "diff": 0.31134628350708327,
+   "median_diff": 0.24748651128197485,
+   "dev_pp": 6.385977222510841,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 17,
+   "area_label": "Värmland",
+   "period": "2025-12",
+   "share": 0.30495049504950494,
+   "national": 0.11451629087051876,
+   "diff": 0.19043420417898618,
+   "median_diff": 0.24748651128197485,
+   "dev_pp": -5.705230710298867,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 17,
+   "area_label": "Värmland",
+   "period": "2026-06",
+   "share": 0.28803963198867655,
+   "national": 0.09858648943666837,
+   "diff": 0.18945314255200818,
+   "median_diff": 0.24748651128197485,
+   "dev_pp": -5.803336872996667,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 17,
+   "area_label": "Värmland",
+   "period": "2026-07",
+   "share": 0.17348377997179126,
+   "national": 0.06706799835818854,
+   "diff": 0.10641578161360273,
+   "median_diff": 0.24748651128197485,
+   "dev_pp": -14.107072966837213,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 18,
+   "area_label": "Örebro",
+   "period": "2025-07",
+   "share": 0.25958702064896755,
+   "national": 0.08030717167773005,
+   "diff": 0.1792798489712375,
+   "median_diff": 0.2919021856905708,
+   "dev_pp": -11.26223367193333,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 18,
+   "area_label": "Örebro",
+   "period": "2026-06",
+   "share": 0.3378076062639821,
+   "national": 0.09858648943666837,
+   "diff": 0.23922111682731373,
+   "median_diff": 0.2919021856905708,
+   "dev_pp": -5.2681068863257074,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 18,
+   "area_label": "Örebro",
+   "period": "2026-07",
+   "share": 0.2356687898089172,
+   "national": 0.06706799835818854,
+   "diff": 0.16860079145072865,
+   "median_diff": 0.2919021856905708,
+   "dev_pp": -12.330139423984216,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2025-08",
+   "share": 0.3331015299026426,
+   "national": 0.17213559210634416,
+   "diff": 0.16096593779629842,
+   "median_diff": 0.10887990447624313,
+   "dev_pp": 5.208603332005529,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2025-09",
+   "share": 0.4020779220779221,
+   "national": 0.20418166680347574,
+   "diff": 0.19789625527444635,
+   "median_diff": 0.10887990447624313,
+   "dev_pp": 8.901635079820322,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2026-06",
+   "share": 0.13541666666666666,
+   "national": 0.09858648943666837,
+   "diff": 0.03683017722999829,
+   "median_diff": 0.10887990447624313,
+   "dev_pp": -7.204972724624484,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 20,
+   "area_label": "Dalarna",
+   "period": "2026-07",
+   "share": 0.10968494749124855,
+   "national": 0.06706799835818854,
+   "diff": 0.04261694913306001,
+   "median_diff": 0.10887990447624313,
+   "dev_pp": -6.626295534318312,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2025-07",
+   "share": 0.3657142857142857,
+   "national": 0.08030717167773005,
+   "diff": 0.28540711403655566,
+   "median_diff": 0.1648955192742219,
+   "dev_pp": 12.051159476233375,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 21,
+   "area_label": "Gävleborg",
+   "period": "2026-06",
+   "share": 0.14893617021276595,
+   "national": 0.09858648943666837,
+   "diff": 0.05034968077609758,
+   "median_diff": 0.1648955192742219,
+   "dev_pp": -11.454583849812433,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2025-07",
+   "share": 0.05217391304347826,
+   "national": 0.08030717167773005,
+   "diff": -0.02813325863425179,
+   "median_diff": 0.07327427002340826,
+   "dev_pp": -10.140752865766006,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2025-09",
+   "share": 0.3723129836629407,
+   "national": 0.20418166680347574,
+   "diff": 0.16813131685946495,
+   "median_diff": 0.07327427002340826,
+   "dev_pp": 9.485704683605668,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2026-02",
+   "share": 0.27488584474885847,
+   "national": 0.14470200394559235,
+   "diff": 0.13018384080326612,
+   "median_diff": 0.07327427002340826,
+   "dev_pp": 5.690957077985785,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2026-06",
+   "share": 0.09302325581395349,
+   "national": 0.09858648943666837,
+   "diff": -0.00556323362271488,
+   "median_diff": 0.07327427002340826,
+   "dev_pp": -7.883750364612315,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 22,
+   "area_label": "Västernorrland",
+   "period": "2026-07",
+   "share": 0.04207920792079208,
+   "national": 0.06706799835818854,
+   "diff": -0.024988790437396456,
+   "median_diff": 0.07327427002340826,
+   "dev_pp": -9.826306046080472,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 23,
+   "area_label": "Jämtland Härjedalen",
+   "period": "2025-07",
+   "share": 0.40229885057471265,
+   "national": 0.08030717167773005,
+   "diff": 0.3219916788969826,
+   "median_diff": 0.2305837394687834,
+   "dev_pp": 9.140793942819919,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 23,
+   "area_label": "Jämtland Härjedalen",
+   "period": "2025-08",
+   "share": 0.5007564296520424,
+   "national": 0.17213559210634416,
+   "diff": 0.3286208375456982,
+   "median_diff": 0.2305837394687834,
+   "dev_pp": 9.80370980769148,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 23,
+   "area_label": "Jämtland Härjedalen",
+   "period": "2025-09",
+   "share": 0.5363321799307958,
+   "national": 0.20418166680347574,
+   "diff": 0.33215051312732013,
+   "median_diff": 0.2305837394687834,
+   "dev_pp": 10.156677365853673,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-07",
+   "share": 0.8048780487804879,
+   "national": 0.08030717167773005,
+   "diff": 0.7245708771027578,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": 35.102154643451534,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-08",
+   "share": 0.7863720073664825,
+   "national": 0.17213559210634416,
+   "diff": 0.6142364152601383,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": 24.06870845918958,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-09",
+   "share": 0.7508690614136733,
+   "national": 0.20418166680347574,
+   "diff": 0.5466873946101976,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": 17.31380639419551,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-11",
+   "share": 0.5871121718377088,
+   "national": 0.13409406284071762,
+   "diff": 0.4530181089969912,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": 7.946877832874871,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2025-12",
+   "share": 0.8126888217522659,
+   "national": 0.11451629087051876,
+   "diff": 0.6981725308817471,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": 32.462320021350465,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-02",
+   "share": 0.41512125534950073,
+   "national": 0.14470200394559235,
+   "diff": 0.2704192514039084,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": -10.313007926433409,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-03",
+   "share": 0.3619322278298486,
+   "national": 0.14429163440958148,
+   "diff": 0.2176405934202671,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": -15.590873724797538,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-04",
+   "share": 0.29245283018867924,
+   "national": 0.12621504039776257,
+   "diff": 0.16623778979091666,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": -20.73115408773258,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-05",
+   "share": 0.3162118780096308,
+   "national": 0.12225182773964062,
+   "diff": 0.1939600502699902,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": -17.958928039825228,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 24,
+   "area_label": "Västerbotten",
+   "period": "2026-06",
+   "share": 0.38144329896907214,
+   "national": 0.09858648943666837,
+   "diff": 0.2828568095324038,
+   "median_diff": 0.3735493306682425,
+   "dev_pp": -9.06925211358387,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2025-08",
+   "share": 0.5630081300813008,
+   "national": 0.17213559210634416,
+   "diff": 0.39087253797495664,
+   "median_diff": 0.2961519520018031,
+   "dev_pp": 9.472058597315353,
+   "direction": "high"
+  },
+  {
+   "outcome": "tr",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2026-06",
+   "share": 0.26425591098748263,
+   "national": 0.09858648943666837,
+   "diff": 0.16566942155081427,
+   "median_diff": 0.2961519520018031,
+   "dev_pp": -13.048253045098884,
+   "direction": "low"
+  },
+  {
+   "outcome": "tr",
+   "area": 25,
+   "area_label": "Norrbotten",
+   "period": "2026-07",
+   "share": 0.20618556701030927,
+   "national": 0.06706799835818854,
+   "diff": 0.13911756865212072,
+   "median_diff": 0.2961519520018031,
+   "dev_pp": -15.70343833496824,
+   "direction": "low"
+  }
+ ],
+ "level_shifts": [
+  {
+   "outcome": "fv",
+   "area": 4,
+   "area_label": "Södermanland",
+   "first_period": "2025-09",
+   "median_diff_before": 0.008697781488626322,
+   "median_diff_after": 0.0955172054361739,
+   "shift_pp": 8.681942394754758,
+   "flagged": true
+  },
+  {
+   "outcome": "fv",
+   "area": 10,
+   "area_label": "Blekinge",
+   "first_period": "2025-11",
+   "median_diff_before": 0.10086164641591497,
+   "median_diff_after": 0.08561187979150137,
+   "shift_pp": -1.52497666244136,
+   "flagged": false
+  },
+  {
+   "outcome": "fv",
+   "area": 20,
+   "area_label": "Dalarna",
+   "first_period": "2025-10",
+   "median_diff_before": 0.034308395582448,
+   "median_diff_after": 0.17283774228262108,
+   "shift_pp": 13.852934670017309,
+   "flagged": true
+  },
+  {
+   "outcome": "tr",
+   "area": 4,
+   "area_label": "Södermanland",
+   "first_period": "2025-09",
+   "median_diff_before": 0.17176767496716866,
+   "median_diff_after": 0.1770599112410296,
+   "shift_pp": 0.529223627386094,
+   "flagged": false
+  },
+  {
+   "outcome": "tr",
+   "area": 10,
+   "area_label": "Blekinge",
+   "first_period": "2025-11",
+   "median_diff_before": 0.11987706020602516,
+   "median_diff_after": 0.10287939190970395,
+   "shift_pp": -1.6997668296321211,
+   "flagged": false
+  },
+  {
+   "outcome": "tr",
+   "area": 20,
+   "area_label": "Dalarna",
+   "first_period": "2025-10",
+   "median_diff_before": 0.16096593779629842,
+   "median_diff_after": 0.09398758756340328,
+   "shift_pp": -6.697835023289514,
+   "flagged": true
+  }
+ ],
+ "complement": {}
+}

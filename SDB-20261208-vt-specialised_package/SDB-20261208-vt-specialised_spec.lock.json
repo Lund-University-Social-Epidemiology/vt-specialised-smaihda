@@ -1,0 +1,14 @@
+{
+ "spec": "SDB-20261208-vt-specialised_spec.yaml",
+ "spec_sha256": "98d3119922125fd9107b47b47b045b007ca9b564a3bafd830776e599ec0fc8da",
+ "locked_at": "2026-12-08T22:08:49Z",
+ "toolkit_version": "1.6.0",
+ "toolkit_commit": "2959ae4ae4ce061d0f7a7c2be8a31481b6879567",
+ "engine_commit": "1ec2dc474f74bae9e6f8060f2b075ee85328a6a8",
+ "profile": {
+  "profile": "socialstyrelsen_sdb",
+  "file": "socialstyrelsen_sdb.yaml",
+  "from_path": false,
+  "sha256": "64804abeaefb33f0ce2e625e064cca84e4b4d9dc92293166b588c4615a5c721e"
+ }
+}
